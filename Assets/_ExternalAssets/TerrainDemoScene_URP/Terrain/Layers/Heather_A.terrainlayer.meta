@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bcda2e0354455ec4da8d967366d4b015
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 213197
+  packageName: Unity URP Terrain | Terrain Sample Project
+  packageVersion: 1.0.3
+  assetPath: Assets/TerrainDemoScene_URP/Terrain/Layers/Heather_A.terrainlayer
+  uploadId: 996076

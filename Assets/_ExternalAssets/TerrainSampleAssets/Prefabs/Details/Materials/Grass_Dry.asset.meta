@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cf215e273a57fc940846fc5270f0d23c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 213197
+  packageName: Unity URP Terrain | Terrain Sample Project
+  packageVersion: 1.0.3
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/Prefabs/Details/Materials/Grass_Dry.asset
+  uploadId: 996076

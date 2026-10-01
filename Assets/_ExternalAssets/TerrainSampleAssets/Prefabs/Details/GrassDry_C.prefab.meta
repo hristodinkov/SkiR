@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 56517a7abdb386f4980cdd331cd9a855
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 213197
+  packageName: Unity URP Terrain | Terrain Sample Project
+  packageVersion: 1.0.3
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/Prefabs/Details/GrassDry_C.prefab
+  uploadId: 996076
