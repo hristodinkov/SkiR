@@ -256,7 +256,7 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!1 &1775509176
+--- !u!1 &314051115
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -264,23 +264,23 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1775509179}
-  - component: {fileID: 1775509178}
-  - component: {fileID: 1775509177}
+  - component: {fileID: 314051118}
+  - component: {fileID: 314051117}
+  - component: {fileID: 314051116}
   m_Layer: 0
-  m_Name: Terrain
+  m_Name: Hard Level Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
   m_IsActive: 1
---- !u!154 &1775509177
+--- !u!154 &314051116
 TerrainCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1775509176}
+  m_GameObject: {fileID: 314051115}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -292,18 +292,18 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: 3c7a5c8f757e3b945a33ef5c82ce16db, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 3bf8e7ac61ed9d64ebe15a19673b2a33, type: 2}
   m_EnableTreeColliders: 1
---- !u!218 &1775509178
+--- !u!218 &314051117
 Terrain:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1775509176}
+  m_GameObject: {fileID: 314051115}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: 3c7a5c8f757e3b945a33ef5c82ce16db, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 3bf8e7ac61ed9d64ebe15a19673b2a33, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
@@ -335,15 +335,15 @@ Terrain:
   m_EnableTreesAndDetailsRayTracing: 0
   m_EnableHeightmapLODFrustumCulling: 1
   m_TreeMotionVectorModeOverride: 3
---- !u!4 &1775509179
+--- !u!4 &314051118
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1775509176}
+  m_GameObject: {fileID: 314051115}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -483,4 +483,4 @@ SceneRoots:
   m_Roots:
   - {fileID: 90896026}
   - {fileID: 2011928121}
-  - {fileID: 1775509179}
+  - {fileID: 314051118}
