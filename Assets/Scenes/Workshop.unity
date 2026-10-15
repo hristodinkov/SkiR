@@ -416,8 +416,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.5196893, y: 0.16790529, z: 1.90257}
-  m_Center: {x: -0.12716182, y: 0.041215397, z: 0.42451403}
+  m_Size: {x: 0.5196893, y: 0.16790529, z: 4.655861}
+  m_Center: {x: -0.12715328, y: 0.041215397, z: 1.8011622}
 --- !u!4 &759422475
 Transform:
   m_ObjectHideFlags: 0
@@ -450,6 +450,8 @@ MonoBehaviour:
   boostAction: {fileID: 5066277113596763677, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnLeftAction: {fileID: 806359969945790581, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnRightAction: {fileID: -8142605412032999251, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  boostForce: 10
+  turnSpeed: 45
 --- !u!114 &759422477
 MonoBehaviour:
   m_ObjectHideFlags: 0
