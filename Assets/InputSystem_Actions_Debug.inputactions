@@ -126,7 +126,7 @@
                 {
                     "name": "",
                     "id": "a6a50e27-8659-4ba1-bcfb-ea20298fd539",
-                    "path": "<QuestTouchPlusController>/triggerPressed",
+                    "path": "<XRController>{LeftHand}/{TriggerButton}",
                     "interactions": "",
                     "processors": "",
                     "groups": ";XR",
@@ -148,7 +148,7 @@
                 {
                     "name": "",
                     "id": "210aa0e4-4a60-499e-a92f-acda7265d412",
-                    "path": "<QuestTouchPlusController>/triggerPressed",
+                    "path": "<XRController>{RightHand}/{TriggerButton}",
                     "interactions": "",
                     "processors": "",
                     "groups": ";XR",
