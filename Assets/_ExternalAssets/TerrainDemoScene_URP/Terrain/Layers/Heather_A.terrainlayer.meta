@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 4af3e47a9006bab468098a5a59b417b3
+guid: c112e27da3a78d54eb7c9ec76221ff60
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 8574412962073106934
@@ -11,5 +11,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Layers/Heather_A.terrainlayer
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Layers/Heather_A.terrainlayer
   uploadId: 996076

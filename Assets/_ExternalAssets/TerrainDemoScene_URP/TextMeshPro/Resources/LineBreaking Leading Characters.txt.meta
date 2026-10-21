@@ -11,6 +11,6 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/TextMeshPro/Resources/LineBreaking Leading
-    Characters.txt
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/TextMeshPro/Resources/LineBreaking
+    Leading Characters.txt
   uploadId: 996076
