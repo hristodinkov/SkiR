@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 614bf0650cd114a47886f0e5882b8d1f
+guid: cbac3a2fe58791d418aafe8c053149a7
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -137,5 +137,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Textures/Tidal_Pools_B/Tidal_Pools_B_BaseColor.tif
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Textures/Tidal_Pools_B/Tidal_Pools_B_BaseColor.tif
   uploadId: 996076

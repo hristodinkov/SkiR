@@ -13,5 +13,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/ShaderGraphs/SubGraphs/TerrainMatchUV.shadersubgraph
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/ShaderGraphs/Subgraphs/TerrainMatchUV.shadersubgraph
   uploadId: 996076
