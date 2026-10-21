@@ -19,7 +19,7 @@ public class SkiController : MonoBehaviour
     [Space(5)]
     [Tooltip("The force applied when boosting")]
     [SerializeField]
-    private float boostForce = 10f;
+    private float boostForce = 100f;
 
     [Tooltip("The speed at which the ski turns")]
     [SerializeField]
@@ -27,7 +27,7 @@ public class SkiController : MonoBehaviour
     
     [Tooltip("The sensitivity of the camera while testing")]
     [SerializeField]
-    private float cameraSensitivity = 1f;
+    private float cameraSensitivity = 10f;
 
     private Rigidbody rb;
     private Camera playerCamera;

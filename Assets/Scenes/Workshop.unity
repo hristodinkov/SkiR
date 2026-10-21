@@ -676,26 +676,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7510730634894331465, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: boostForce
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: cameraSensitivity
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 8738884498525246214, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: m_Mass
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 8738884498525246214, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: m_Constraints
-      value: 64
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
