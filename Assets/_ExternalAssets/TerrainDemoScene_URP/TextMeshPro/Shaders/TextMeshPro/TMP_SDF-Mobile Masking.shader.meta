@@ -12,6 +12,6 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/TextMeshPro/Shaders/TextMeshPro/TMP_SDF-Mobile
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/TextMeshPro/Shaders/TextMeshPro/TMP_SDF-Mobile
     Masking.shader
   uploadId: 996076

@@ -22,5 +22,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/TextMeshPro/Fonts/LiberationSans.ttf
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/TextMeshPro/Fonts/LiberationSans.ttf
   uploadId: 996076
