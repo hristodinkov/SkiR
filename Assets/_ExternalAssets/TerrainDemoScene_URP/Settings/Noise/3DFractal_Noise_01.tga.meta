@@ -113,5 +113,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Settings/Noise/3DFractal_Noise_01.tga
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Settings/Noise/3DFractal_Noise_01.tga
   uploadId: 996076

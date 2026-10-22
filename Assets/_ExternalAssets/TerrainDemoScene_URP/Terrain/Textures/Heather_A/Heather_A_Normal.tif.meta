@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 75669031fd62a454f908f75c706d2f00
+guid: 669bf69343f0e6547ad8ba84330b681a
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -137,5 +137,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Textures/Heather_A/Heather_A_Normal.tif
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Textures/Heather_A/Heather_A_Normal.tif
   uploadId: 996076

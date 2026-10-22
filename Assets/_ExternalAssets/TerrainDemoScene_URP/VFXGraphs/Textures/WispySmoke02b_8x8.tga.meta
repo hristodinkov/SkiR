@@ -91,5 +91,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/VFXGraphs/Textures/WispySmoke02b_8x8.tga
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/VFXGraphs/Textures/WispySmoke02b_8x8.tga
   uploadId: 996076

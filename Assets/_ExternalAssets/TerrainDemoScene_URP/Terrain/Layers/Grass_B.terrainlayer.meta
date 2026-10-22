@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: f74ea0ddf3748cc42a290a87f589979f
+guid: 19c2fa88c345f1a4cab4abe6c7b8c227
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 8574412962073106934
@@ -11,5 +11,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Layers/Grass_B.terrainlayer
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Layers/Grass_B.terrainlayer
   uploadId: 996076
