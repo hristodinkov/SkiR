@@ -14,5 +14,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Scripts/TerrainTreeToggle.cs
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Scripts/TerrainTreeToggle.cs
   uploadId: 996076

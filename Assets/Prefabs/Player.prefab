@@ -140,7 +140,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3927511601802456055}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.35758507, z: -0, w: 0.9338806}
+  m_LocalRotation: {x: 0, y: -0.3575857, z: 0, w: 0.9338803}
   m_LocalPosition: {x: 1462.962, y: 386.136, z: 558.78}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -148,7 +148,7 @@ Transform:
   - {fileID: 4305538522015023854}
   - {fileID: 2995799551172676852}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -41.904, z: 0}
 --- !u!65 &6420534484563733599
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -178,7 +178,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3927511601802456055}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -195,7 +195,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 64
   m_CollisionDetection: 2
 --- !u!114 &1171737398734548343
 MonoBehaviour:
@@ -242,8 +242,9 @@ MonoBehaviour:
   boostAction: {fileID: 5066277113596763677, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnLeftAction: {fileID: 806359969945790581, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnRightAction: {fileID: -8142605412032999251, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
-  boostForce: 10
-  turnSpeed: 45
+  boostForce: 100
+  skiTurnSpeed: 45
+  cameraSensitivity: 10
 --- !u!1 &4897798310427344874
 GameObject:
   m_ObjectHideFlags: 0
