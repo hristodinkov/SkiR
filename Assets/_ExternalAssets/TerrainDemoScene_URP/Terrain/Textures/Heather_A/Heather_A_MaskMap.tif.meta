@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: aac8d7ca25bcf314f81eab1599b0033c
+guid: c72ae43e6647faf40a4819eff95a3caf
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -137,5 +137,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Textures/Heather_A/Heather_A_MaskMap.tif
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Textures/Heather_A/Heather_A_MaskMap.tif
   uploadId: 996076

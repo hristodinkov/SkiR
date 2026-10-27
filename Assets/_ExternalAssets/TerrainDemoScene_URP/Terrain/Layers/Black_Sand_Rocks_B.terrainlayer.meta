@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: acf9e1674baa9aa4f8d683ab20f9da5c
+guid: f1a0943969f5d7641a222fe1435f9182
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 8574412962073106934
@@ -11,5 +11,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Layers/Black_Sand_Rocks_B.terrainlayer
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Layers/Black_Sand_Rocks_B.terrainlayer
   uploadId: 996076

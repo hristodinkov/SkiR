@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: da738339f3de549408660922b454c776
+guid: 6505e55cd8d0b924aa94d46e92041930
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 8574412962073106934
@@ -11,5 +11,5 @@ AssetOrigin:
   productId: 213197
   packageName: Unity URP Terrain | Terrain Sample Project
   packageVersion: 1.0.3
-  assetPath: Assets/TerrainDemoScene_URP/Terrain/Layers/Tidal_Pools_B.terrainlayer
+  assetPath: Assets/_ExternalAssets/TerrainDemoScene_URP/Terrain/Layers/Tidal_Pools_B.terrainlayer
   uploadId: 996076
