@@ -1,9 +1,8 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody))]
-public class SkiController : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
 
     [Header("Input Actions")]
@@ -14,6 +13,10 @@ public class SkiController : MonoBehaviour
     public InputActionReference turnLeftAction;
     [Tooltip("Add an input action called Player/TurnRight")]
     public InputActionReference turnRightAction;
+    [Tooltip("Add an input action called Player/TurnLeftXR")]
+    public InputActionReference turnLeftActionXR;
+    [Tooltip("Add an input action called Player/TurnRightXR")]
+    public InputActionReference turnRightActionXR;
 
     [Header("Ski Settings")]
     [Space(5)]
@@ -33,7 +36,6 @@ public class SkiController : MonoBehaviour
     [SerializeField]
     private float maxTilt = 50f;
 
-    [Header("Ground Check")]
     [Tooltip("How far below the player to look for ground")]
     [SerializeField]
     private float groundCheckDistance = 1f;
@@ -62,15 +64,25 @@ public class SkiController : MonoBehaviour
 
     private void OnEnable()
     {
+        boostAction.action.Enable();
         turnLeftAction.action.Enable();
         turnRightAction.action.Enable();
-  
+        turnLeftActionXR.action.Enable();
+        turnRightActionXR.action.Enable();
+
+        boostAction.action.performed += OnBoost;
+
     }
 
     private void OnDisable()
     {
+        boostAction.action.Disable();
         turnLeftAction.action.Disable();
         turnRightAction.action.Disable();
+        turnLeftActionXR.action.Disable();
+        turnRightActionXR.action.Disable();
+
+        boostAction.action.performed -= OnBoost;
     }
 
     private void Update()
@@ -83,8 +95,19 @@ public class SkiController : MonoBehaviour
         {
             OnTurnRight();
         }
+        float left = turnLeftActionXR.action.ReadValue<float>();
+        float right = turnRightActionXR.action.ReadValue<float>();
+        float turn = right - left;
+
+        if (Mathf.Abs(turn) > 0.05f)
+        {
+            transform.Rotate(Vector3.up, turn * skiTurnSpeed * Time.deltaTime);
+        }
+        print("Left: " + left + ", Right: " + right);
         CameraRotatePC();
     }
+
+
 
     private void CameraRotatePC()
     {
@@ -129,11 +152,10 @@ public class SkiController : MonoBehaviour
         Debug.DrawRay(origin, Vector3.down * (groundCheckDistance + 0.1f), rayColor);
     }
 
-    public void OnBoost()
+    public void OnBoost(InputAction.CallbackContext context)
     {
-        if (!isGrounded) return;
-        if (rb != null)
-            rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
+        if (!isGrounded || !context.performed || !rb) return;
+        rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
     }
 
     private void OnTurnLeft() 
@@ -144,4 +166,5 @@ public class SkiController : MonoBehaviour
     {
         transform.Rotate(Vector3.up, skiTurnSpeed * Time.deltaTime);
     }
+
 }
