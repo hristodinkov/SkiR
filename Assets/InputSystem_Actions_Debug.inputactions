@@ -65,6 +65,26 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "TurnLeftXR",
+                    "type": "Value",
+                    "id": "376f77f9-5175-406f-8cfc-d01729d1036b",
+                    "expectedControlType": "Axis",
+                    "processors": "Normalize(max=1)",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "TurnRightXR",
+                    "type": "Value",
+                    "id": "c4784894-212c-435b-86d1-a3ba8dc4537e",
+                    "expectedControlType": "Axis",
+                    "processors": "Normalize(max=1)",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -125,33 +145,11 @@
                 },
                 {
                     "name": "",
-                    "id": "a6a50e27-8659-4ba1-bcfb-ea20298fd539",
-                    "path": "<XRController>{LeftHand}/{TriggerButton}",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";XR",
-                    "action": "TurnLeft",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "db5b4380-29e7-4251-bf5a-2cae273d32fc",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
-                    "action": "TurnRight",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "210aa0e4-4a60-499e-a92f-acda7265d412",
-                    "path": "<XRController>{RightHand}/{TriggerButton}",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";XR",
                     "action": "TurnRight",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -175,6 +173,28 @@
                     "processors": "",
                     "groups": "",
                     "action": "CameraRotateHold",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f69c8fea-ae2c-4e9f-901a-5205899eb608",
+                    "path": "<QuestTouchPlusController>{LeftHand}/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";XR",
+                    "action": "TurnLeftXR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "51651415-16bd-4db2-8f21-8619f71a9953",
+                    "path": "<QuestTouchPlusController>{RightHand}/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";XR",
+                    "action": "TurnRightXR",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
