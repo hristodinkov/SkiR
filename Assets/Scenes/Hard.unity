@@ -1120,7 +1120,7 @@ GameObject:
   - component: {fileID: 578242963}
   - component: {fileID: 578242962}
   - component: {fileID: 578242961}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hard Level Terrain 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2399,7 +2399,7 @@ GameObject:
   - component: {fileID: 1261362618}
   - component: {fileID: 1261362617}
   - component: {fileID: 1261362616}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hard Level Terrain 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2662,7 +2662,7 @@ GameObject:
   - component: {fileID: 1333512377}
   - component: {fileID: 1333512376}
   - component: {fileID: 1333512375}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hard Level Terrain 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
