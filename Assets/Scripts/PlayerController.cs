@@ -17,6 +17,10 @@ public class PlayerController : MonoBehaviour
     public InputActionReference turnLeftActionXR;
     [Tooltip("Add an input action called Player/TurnRightXR")]
     public InputActionReference turnRightActionXR;
+    [Tooltip("Add an input action called Player/LeftGrabXR")]
+    public InputActionReference leftGrabXR;
+    [Tooltip("Add an input action called Player/RightGrabXR")]
+    public InputActionReference rightGrabXR;
 
     [Header("Ski Settings")]
     [Space(5)]
@@ -87,6 +91,13 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        SkiRotation();
+
+        CameraRotatePC();
+    }
+
+    private void SkiRotation()
+    {
         if (turnLeftAction.action.IsPressed())
         {
             OnTurnLeft();
@@ -103,11 +114,7 @@ public class PlayerController : MonoBehaviour
         {
             transform.Rotate(Vector3.up, turn * skiTurnSpeed * Time.deltaTime);
         }
-        print("Left: " + left + ", Right: " + right);
-        CameraRotatePC();
     }
-
-
 
     private void CameraRotatePC()
     {
@@ -154,10 +161,13 @@ public class PlayerController : MonoBehaviour
 
     public void OnBoost(InputAction.CallbackContext context)
     {
+        Boost(context);
+    }
+    private void Boost(in InputAction.CallbackContext context)
+    {
         if (!isGrounded || !context.performed || !rb) return;
         rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
     }
-
     private void OnTurnLeft() 
     {
         transform.Rotate(Vector3.up, -skiTurnSpeed * Time.deltaTime);

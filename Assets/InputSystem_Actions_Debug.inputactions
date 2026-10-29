@@ -85,6 +85,26 @@
                     "interactions": "",
                     "initialStateCheck": true,
                     "priority": 0
+                },
+                {
+                    "name": "LeftGripXR",
+                    "type": "Button",
+                    "id": "259d8879-d962-4b9b-aa0d-125cb9c1cf15",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "RightGripXR",
+                    "type": "Button",
+                    "id": "5c448419-da82-4598-9f1f-75c72fb85d07",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -195,6 +215,28 @@
                     "processors": "",
                     "groups": ";XR",
                     "action": "TurnRightXR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "40b5cfa2-de8a-4e6d-ad6d-e28588019427",
+                    "path": "<XRController>{LeftHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";XR",
+                    "action": "LeftGripXR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "19c52133-85f9-4660-a2b9-ad54d5836ea8",
+                    "path": "<XRController>{RightHand}/gripPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";XR",
+                    "action": "RightGripXR",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
