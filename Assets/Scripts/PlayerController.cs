@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerController : MonoBehaviour
 {
+    #region Inspector Fields
 
     [Header("Input Actions")]
     [Space(5)]
@@ -29,21 +30,38 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float boostForce = 100f;
 
+    [Tooltip("Seconds between boosts")]
+    [SerializeField]
+    private float boostCooldown = 1f;
+
+    [Tooltip("The maximum speed of the ski in meters per second")]
+    [SerializeField]
+    private float maxSpeed = 20f;
+
     [Tooltip("The speed at which the ski turns")]
     [SerializeField]
     private float skiTurnSpeed = 45f;
-    
+
     [Tooltip("The sensitivity of the camera while testing")]
     [SerializeField]
     private float cameraSensitivity = 10f;
 
+    [Header("Stabilization")]
+    [Space(5)]
     [Tooltip("Maximum tilt away from upright on the X-axis, in degrees")]
     [SerializeField]
     private float maxTiltOnXAxis = 30f;
+
     [Tooltip("Maximum tilt away from upright on the Z-axis, in degrees")]
     [SerializeField]
     private float maxTiltOnZAxis = 30f;
 
+    [Tooltip("How fast the player go back to base rotation of (0,y,0)")]
+    [SerializeField]
+    private float airLevelingSpeed = 3f;
+
+    [Header("Ground Check")]
+    [Space(5)]
     [Tooltip("How far below the player to look for ground")]
     [SerializeField]
     private float groundCheckDistance = 1f;
@@ -52,29 +70,25 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private LayerMask groundLayers;
 
-    [Tooltip("The maximum speed of the ski in meters per second")]
-    [SerializeField]
-    private float maxSpeed = 20f;
-    [Tooltip("Seconds between boosts")]
-    [SerializeField]
-    private float boostCooldown = 1f;
+    #endregion
 
-    private float lastBoostTime = float.MinValue;
+    #region Private Fields
 
-    [Tooltip("How fast the player go back to base rotation of (0,y,0)")]
-    [SerializeField]
-    private float airLevelingSpeed = 3f;
     private Rigidbody rb;
     private Camera playerCamera;
     private Vector3 originRaycastVector;
+    private float turnInput;
+    private float lastBoostTime = float.MinValue;
 
+    #endregion
 
+    #region Unity Methods
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
         playerCamera = GetComponentInChildren<Camera>();
-        originRaycastVector =  Vector3.up * 0.1f;
+        originRaycastVector = Vector3.up * 0.1f;
     }
 
     private void OnEnable()
@@ -101,16 +115,74 @@ public class PlayerController : MonoBehaviour
     {
         SkiRotation();
         CameraRotatePC();
-     
     }
+
+    private void FixedUpdate()
+    {
+        AirStabilization();
+        ApplyTurn();
+        //MaxSpeed();
+        KeepAboveGround();
+    }
+
     private void LateUpdate()
     {
         FlipPrevention();
     }
-    private void FixedUpdate()
+
+    #endregion
+
+    #region Input Handling
+
+    private void SkiRotation()
     {
-        AirStabilization();
-        MaxSpeed();
+        float pc = 0f;
+        if (turnLeftAction.action.IsPressed()) pc -= 1f;
+        if (turnRightAction.action.IsPressed()) pc += 1f;
+
+        float vr = turnRightActionXR.action.ReadValue<float>() - turnLeftActionXR.action.ReadValue<float>();
+        if (Mathf.Abs(vr) < 0.05f)
+        {
+            vr = 0f;
+        }
+
+        turnInput = Mathf.Clamp(pc + vr, -1f, 1f);
+    }
+
+    public void OnBoost(InputAction.CallbackContext context)
+    {
+        Boost(context);
+    }
+
+    private void Enable(InputActionReference inputAction)
+    {
+        inputAction.action.Enable();
+    }
+
+    private void Disable(InputActionReference inputAction)
+    {
+        inputAction.action.Disable();
+    }
+
+    #endregion
+
+    #region Movement
+
+    private void ApplyTurn()
+    {
+        if (turnInput == 0f) return;
+        Quaternion turn = Quaternion.Euler(0f, turnInput * skiTurnSpeed * Time.fixedDeltaTime, 0f);
+        rb.MoveRotation(rb.rotation * turn);
+    }
+
+    private void Boost(in InputAction.CallbackContext context)
+    {
+        if (!IsGrounded() || !context.performed || !rb) return;
+        if (Time.time < lastBoostTime + boostCooldown) return;
+        if (rb.linearVelocity.magnitude > maxSpeed) return;
+
+        lastBoostTime = Time.time;
+        rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
     }
 
     private void MaxSpeed()
@@ -121,6 +193,10 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    #endregion
+
+    #region Stabilization
+
     private void AirStabilization()
     {
         Color rayColor = Color.green;
@@ -128,51 +204,12 @@ public class PlayerController : MonoBehaviour
         {
             Vector3 angles = transform.eulerAngles;
             Quaternion level = Quaternion.Euler(0f, angles.y, 0f);
-            transform.rotation = Quaternion.Lerp(transform.rotation, level, airLevelingSpeed * Time.fixedDeltaTime);
+            rb.MoveRotation(Quaternion.Lerp(rb.rotation, level, airLevelingSpeed * Time.fixedDeltaTime));
+            //transform.rotation = Quaternion.Lerp(transform.rotation, level, airLevelingSpeed * Time.fixedDeltaTime);
             rayColor = Color.red;
         }
         Debug.DrawRay(originRaycastVector + transform.position, Vector3.down * (groundCheckDistance + 0.1f), rayColor);
     }
-
-    private void SkiRotation()
-    {
-        PCSkiRotation();
-        VRSkiRotation();
-    }
-
-    private void VRSkiRotation()
-    {
-        float left = turnLeftActionXR.action.ReadValue<float>();
-        float right = turnRightActionXR.action.ReadValue<float>();
-        float turn = right - left;
-
-        if (Mathf.Abs(turn) > 0.05f)
-        {
-            transform.Rotate(Vector3.up, turn * skiTurnSpeed * Time.deltaTime);
-        }
-    }
-
-    private void PCSkiRotation()
-    {
-        if (turnLeftAction.action.IsPressed())
-        {
-            OnTurnLeft();
-        }
-        if (turnRightAction.action.IsPressed())
-        {
-            OnTurnRight();
-        }
-    }
-
-    private void CameraRotatePC()
-    {
-        if (Mouse.current is not null && Mouse.current.rightButton.isPressed)
-        {
-            float turnInput = Mouse.current.delta.ReadValue().x;
-            playerCamera.transform.Rotate(Vector3.up, turnInput * cameraSensitivity * Time.deltaTime, Space.Self);
-        }
-    }
-    
 
     private void FlipPrevention()
     {
@@ -185,44 +222,50 @@ public class PlayerController : MonoBehaviour
         x = Mathf.Clamp(x, -maxTiltOnXAxis, maxTiltOnXAxis);
         z = Mathf.Clamp(z, -maxTiltOnZAxis, maxTiltOnZAxis);
 
-        transform.rotation = Quaternion.Euler(x, angles.y, z);
+        rb.MoveRotation(Quaternion.Euler(x, angles.y, z));
 
         if (Mathf.Abs(x) >= maxTiltOnXAxis || Mathf.Abs(z) >= maxTiltOnZAxis)
             rb.angularVelocity = Vector3.zero;
     }
 
-    
+    #endregion
 
-    public void OnBoost(InputAction.CallbackContext context)
-    {
-        Boost(context);
-    }
-    private void Boost(in InputAction.CallbackContext context)
-    {
-        if (!IsGrounded() || !context.performed || !rb) return;
-        if (Time.time < lastBoostTime + boostCooldown) return;
+    #region Ground Handling
 
-        lastBoostTime = Time.time;
-        rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
-    }
-    private void OnTurnLeft() 
-    {
-        transform.Rotate(Vector3.up, -skiTurnSpeed * Time.deltaTime);
-    }
-    private void OnTurnRight()
-    {
-        transform.Rotate(Vector3.up, skiTurnSpeed * Time.deltaTime);
-    }
     private bool IsGrounded()
     {
-        return Physics.Raycast(originRaycastVector+transform.position, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
+        return Physics.Raycast(originRaycastVector + transform.position, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
     }
-    private void Enable(InputActionReference inputAction)
+
+    private void KeepAboveGround()
     {
-        inputAction.action.Enable();
+        Vector3 start = rb.position + Vector3.up * 50f;
+
+        if (Physics.Raycast(start, Vector3.down, out RaycastHit hit, 200f, groundLayers))
+        {
+            if (rb.position.y < hit.point.y)
+            {
+                Vector3 pos = rb.position;
+                pos.y = hit.point.y + 0.2f;
+                rb.position = pos;
+                rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+                print("Clip Prevented");
+            }
+        }
     }
-    private void Disable(InputActionReference inputAction)
+
+    #endregion
+
+    #region Camera
+
+    private void CameraRotatePC()
     {
-        inputAction.action.Disable();
+        if (Mouse.current is not null && Mouse.current.rightButton.isPressed)
+        {
+            float mouseInput = Mouse.current.delta.ReadValue().x;
+            playerCamera.transform.Rotate(Vector3.up, mouseInput * cameraSensitivity * Time.deltaTime, Space.Self);
+        }
     }
+
+    #endregion
 }
