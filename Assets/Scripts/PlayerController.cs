@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -36,9 +37,12 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float cameraSensitivity = 10f;
 
-    [Tooltip("Maximum tilt away from upright, in degrees")]
+    [Tooltip("Maximum tilt away from upright on the X-axis, in degrees")]
     [SerializeField]
-    private float maxTilt = 50f;
+    private float maxTiltOnXAxis = 30f;
+    [Tooltip("Maximum tilt away from upright on the Z-axis, in degrees")]
+    [SerializeField]
+    private float maxTiltOnZAxis = 30f;
 
     [Tooltip("How far below the player to look for ground")]
     [SerializeField]
@@ -48,55 +52,107 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private LayerMask groundLayers;
 
+    [Tooltip("The maximum speed of the ski in meters per second")]
+    [SerializeField]
+    private float maxSpeed = 20f;
+    [Tooltip("Seconds between boosts")]
+    [SerializeField]
+    private float boostCooldown = 1f;
+
+    private float lastBoostTime = float.MinValue;
+
     [Tooltip("How fast the player go back to base rotation of (0,y,0)")]
     [SerializeField]
-    private float airLevelSpeed = 3f;
-
-    private bool isGrounded;
-
-
+    private float airLevelingSpeed = 3f;
     private Rigidbody rb;
     private Camera playerCamera;
+    private Vector3 originRaycastVector;
 
-   
+
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
         playerCamera = GetComponentInChildren<Camera>();
+        originRaycastVector =  Vector3.up * 0.1f;
     }
 
     private void OnEnable()
     {
-        boostAction.action.Enable();
-        turnLeftAction.action.Enable();
-        turnRightAction.action.Enable();
-        turnLeftActionXR.action.Enable();
-        turnRightActionXR.action.Enable();
-
+        Enable(boostAction);
+        Enable(turnLeftAction);
+        Enable(turnRightAction);
+        Enable(turnLeftActionXR);
+        Enable(turnRightActionXR);
         boostAction.action.performed += OnBoost;
-
     }
 
     private void OnDisable()
     {
-        boostAction.action.Disable();
-        turnLeftAction.action.Disable();
-        turnRightAction.action.Disable();
-        turnLeftActionXR.action.Disable();
-        turnRightActionXR.action.Disable();
-
+        Disable(boostAction);
+        Disable(turnLeftAction);
+        Disable(turnRightAction);
+        Disable(turnLeftActionXR);
+        Disable(turnRightActionXR);
         boostAction.action.performed -= OnBoost;
     }
 
     private void Update()
     {
         SkiRotation();
-
         CameraRotatePC();
+     
+    }
+    private void LateUpdate()
+    {
+        FlipPrevention();
+    }
+    private void FixedUpdate()
+    {
+        AirStabilization();
+        MaxSpeed();
+    }
+
+    private void MaxSpeed()
+    {
+        if (rb.linearVelocity.magnitude > maxSpeed)
+        {
+            rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
+        }
+    }
+
+    private void AirStabilization()
+    {
+        Color rayColor = Color.green;
+        if (!IsGrounded())
+        {
+            Vector3 angles = transform.eulerAngles;
+            Quaternion level = Quaternion.Euler(0f, angles.y, 0f);
+            transform.rotation = Quaternion.Lerp(transform.rotation, level, airLevelingSpeed * Time.fixedDeltaTime);
+            rayColor = Color.red;
+        }
+        Debug.DrawRay(originRaycastVector + transform.position, Vector3.down * (groundCheckDistance + 0.1f), rayColor);
     }
 
     private void SkiRotation()
+    {
+        PCSkiRotation();
+        VRSkiRotation();
+    }
+
+    private void VRSkiRotation()
+    {
+        float left = turnLeftActionXR.action.ReadValue<float>();
+        float right = turnRightActionXR.action.ReadValue<float>();
+        float turn = right - left;
+
+        if (Mathf.Abs(turn) > 0.05f)
+        {
+            transform.Rotate(Vector3.up, turn * skiTurnSpeed * Time.deltaTime);
+        }
+    }
+
+    private void PCSkiRotation()
     {
         if (turnLeftAction.action.IsPressed())
         {
@@ -105,14 +161,6 @@ public class PlayerController : MonoBehaviour
         if (turnRightAction.action.IsPressed())
         {
             OnTurnRight();
-        }
-        float left = turnLeftActionXR.action.ReadValue<float>();
-        float right = turnRightActionXR.action.ReadValue<float>();
-        float turn = right - left;
-
-        if (Mathf.Abs(turn) > 0.05f)
-        {
-            transform.Rotate(Vector3.up, turn * skiTurnSpeed * Time.deltaTime);
         }
     }
 
@@ -124,8 +172,9 @@ public class PlayerController : MonoBehaviour
             playerCamera.transform.Rotate(Vector3.up, turnInput * cameraSensitivity * Time.deltaTime, Space.Self);
         }
     }
+    
 
-    private void LateUpdate()
+    private void FlipPrevention()
     {
         Vector3 angles = transform.eulerAngles;
         //Basically makes the angles go from -180 to 180 instead of 0 to 360, which is easier to work with
@@ -133,31 +182,16 @@ public class PlayerController : MonoBehaviour
         float z = Mathf.DeltaAngle(0f, angles.z);
 
         // Cap each tilt to the limit
-        x = Mathf.Clamp(x, -maxTilt, maxTilt);
-        z = Mathf.Clamp(z, -maxTilt, maxTilt);
+        x = Mathf.Clamp(x, -maxTiltOnXAxis, maxTiltOnXAxis);
+        z = Mathf.Clamp(z, -maxTiltOnZAxis, maxTiltOnZAxis);
 
         transform.rotation = Quaternion.Euler(x, angles.y, z);
 
-        if (Mathf.Abs(x) >= maxTilt || Mathf.Abs(z) >= maxTilt)
+        if (Mathf.Abs(x) >= maxTiltOnXAxis || Mathf.Abs(z) >= maxTiltOnZAxis)
             rb.angularVelocity = Vector3.zero;
     }
 
-    private void FixedUpdate()
-    {
-        Vector3 origin = transform.position + Vector3.up * 0.1f;
-        isGrounded = Physics.Raycast(origin, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
-        Color rayColor = Color.green;
-
-        if (!isGrounded)
-        {
-            Vector3 angles = transform.eulerAngles;
-            Quaternion level = Quaternion.Euler(0f, angles.y, 0f);
-            transform.rotation = Quaternion.Lerp(transform.rotation, level, airLevelSpeed * Time.fixedDeltaTime);
-            rayColor = Color.red;
-        }
-
-        Debug.DrawRay(origin, Vector3.down * (groundCheckDistance + 0.1f), rayColor);
-    }
+    
 
     public void OnBoost(InputAction.CallbackContext context)
     {
@@ -165,7 +199,10 @@ public class PlayerController : MonoBehaviour
     }
     private void Boost(in InputAction.CallbackContext context)
     {
-        if (!isGrounded || !context.performed || !rb) return;
+        if (!IsGrounded() || !context.performed || !rb) return;
+        if (Time.time < lastBoostTime + boostCooldown) return;
+
+        lastBoostTime = Time.time;
         rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
     }
     private void OnTurnLeft() 
@@ -176,5 +213,16 @@ public class PlayerController : MonoBehaviour
     {
         transform.Rotate(Vector3.up, skiTurnSpeed * Time.deltaTime);
     }
-
+    private bool IsGrounded()
+    {
+        return Physics.Raycast(originRaycastVector+transform.position, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
+    }
+    private void Enable(InputActionReference inputAction)
+    {
+        inputAction.action.Enable();
+    }
+    private void Disable(InputActionReference inputAction)
+    {
+        inputAction.action.Disable();
+    }
 }

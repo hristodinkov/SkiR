@@ -177,9 +177,9 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3927511601802456055}
   serializedVersion: 5
-  m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_Mass: 75
+  m_LinearDamping: 0.02
+  m_AngularDamping: 2
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -193,8 +193,8 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 64
+  m_Interpolate: 1
+  m_Constraints: 0
   m_CollisionDetection: 2
 --- !u!114 &8222521872223498933
 MonoBehaviour:
@@ -213,15 +213,20 @@ MonoBehaviour:
   turnRightAction: {fileID: -8142605412032999251, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnLeftActionXR: {fileID: 301812538219448939, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnRightActionXR: {fileID: -1120509763293526469, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
-  boostForce: 100
-  skiTurnSpeed: 45
+  leftGrabXR: {fileID: 9094922932121084089, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  rightGrabXR: {fileID: 755309589766267076, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  boostForce: 250
+  skiTurnSpeed: 30
   cameraSensitivity: 10
-  maxTilt: 30
+  maxTiltOnXAxis: 30
+  maxTiltOnZAxis: 5
   groundCheckDistance: 1
   groundLayers:
     serializedVersion: 2
     m_Bits: 65
-  airLevelSpeed: 3
+  maxSpeed: 20
+  boostCooldown: 1
+  airLevelingSpeed: 3
 --- !u!1 &4897798310427344874
 GameObject:
   m_ObjectHideFlags: 0
@@ -377,7 +382,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1767192439, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: far clip plane
-      value: 3000
+      value: 5000
       objectReference: {fileID: 0}
     - target: {fileID: 153982007679157697, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_Enabled
@@ -397,7 +402,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_EnableFreeYMovement
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_EnableFreeZMovement
@@ -405,6 +410,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_GravityApplicationMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_RequireTwoHandsForTranslation
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}

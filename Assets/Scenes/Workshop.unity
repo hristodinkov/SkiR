@@ -632,14 +632,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3749604734839843181, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: m_EnableFreeYMovement
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3749604734839843181, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: m_RequireTwoHandsForTranslation
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3927511601802456055, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_Name
       value: Player
@@ -684,14 +676,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: leftGrabXR
-      value: 
-      objectReference: {fileID: 9094922932121084089, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: rightGrabXR
-      value: 
-      objectReference: {fileID: 755309589766267076, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
