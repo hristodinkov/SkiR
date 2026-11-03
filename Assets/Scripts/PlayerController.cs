@@ -248,7 +248,8 @@ public class PlayerController : MonoBehaviour
                 Vector3 pos = rb.position;
                 pos.y = hit.point.y + 0.2f;
                 rb.position = pos;
-                rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+                rb.AddForce(Vector3.up * 10f, ForceMode.Impulse);
+                //rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
                 print("Clip Prevented");
             }
         }
