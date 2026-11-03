@@ -10,5 +10,5 @@ AssetOrigin:
   productId: 145808
   packageName: Terrain Asset Pack | Terrain Sample
   packageVersion: 2.1.0
-  assetPath: Assets/TerrainSampleAssets/README.pdf
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/README.pdf
   uploadId: 998046
