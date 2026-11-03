@@ -125,5 +125,5 @@ AssetOrigin:
   productId: 145808
   packageName: Terrain Asset Pack | Terrain Sample
   packageVersion: 2.1.0
-  assetPath: Assets/TerrainSampleAssets/Textures/Details/BushDry_Normal.tif
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/Textures/Details/BushDry_Normal.tif
   uploadId: 998046
