@@ -123,7 +123,6 @@ GameObject:
   - component: {fileID: 7500379698693733090}
   - component: {fileID: 6420534484563733599}
   - component: {fileID: 8738884498525246214}
-  - component: {fileID: 1171737398734548343}
   - component: {fileID: 8222521872223498933}
   m_Layer: 2
   m_Name: Player
@@ -168,8 +167,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.5196893, y: 0.16790529, z: 4.655861}
-  m_Center: {x: -0.12715328, y: 0.041215397, z: 1.8011622}
+  m_Size: {x: 0.55249804, y: 0.16790529, z: 4.755551}
+  m_Center: {x: -0.16359045, y: 0.041215397, z: 1.832174}
 --- !u!54 &8738884498525246214
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -178,9 +177,9 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3927511601802456055}
   serializedVersion: 5
-  m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_Mass: 75
+  m_LinearDamping: 0.02
+  m_AngularDamping: 2
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -194,39 +193,9 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_Constraints: 64
   m_CollisionDetection: 2
---- !u!114 &1171737398734548343
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3927511601802456055}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
-  m_NotificationBehavior: 0
-  m_UIInputModule: {fileID: 0}
-  m_DeviceLostEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_DeviceRegainedEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_ControlsChangedEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_ActionEvents: []
-  m_NeverAutoSwitchControlSchemes: 0
-  m_DefaultControlScheme: 
-  m_DefaultActionMap: Player
-  m_SplitScreenIndex: -1
-  m_Camera: {fileID: 0}
 --- !u!114 &8222521872223498933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -242,9 +211,22 @@ MonoBehaviour:
   boostAction: {fileID: 5066277113596763677, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnLeftAction: {fileID: 806359969945790581, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnRightAction: {fileID: -8142605412032999251, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
-  boostForce: 100
-  skiTurnSpeed: 45
+  turnLeftActionXR: {fileID: 301812538219448939, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  turnRightActionXR: {fileID: -1120509763293526469, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  leftGrabXR: {fileID: 9094922932121084089, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  rightGrabXR: {fileID: 755309589766267076, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+  boostForce: 300
+  skiTurnSpeed: 30
   cameraSensitivity: 10
+  maxTiltOnXAxis: 30
+  maxTiltOnZAxis: 3
+  groundCheckDistance: 1
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 65
+  maxSpeed: 20
+  boostCooldown: 1
+  airLevelingSpeed: 3
 --- !u!1 &4897798310427344874
 GameObject:
   m_ObjectHideFlags: 0
@@ -400,10 +382,18 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1767192439, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: far clip plane
-      value: 3000
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 153982007679157697, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 658028464602686504, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_EnableRotation
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
@@ -412,7 +402,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_EnableFreeYMovement
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_EnableFreeZMovement
@@ -420,6 +410,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_GravityApplicationMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 742272467831425975, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_RequireTwoHandsForTranslation
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
@@ -470,9 +464,25 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5739245880472075158, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6232745470614056090, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6480925242510836759, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7054646180837666701, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7347985736721345035, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
