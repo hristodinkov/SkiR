@@ -13,5 +13,5 @@ AssetOrigin:
   productId: 145808
   packageName: Terrain Asset Pack | Terrain Sample
   packageVersion: 2.1.0
-  assetPath: Assets/TerrainSampleAssets/ShaderGraphs/Subgraphs/URPSSS.shadersubgraph
+  assetPath: Assets/_ExternalAssets/TerrainSampleAssets/ShaderGraphs/Subgraphs/URPSSS.shadersubgraph
   uploadId: 998046
