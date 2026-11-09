@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour
 {
     #region Inspector Fields
 
-    [Header("Input Actions")]
+    [Header("Input Actions - PC")]
     [Space(5)]
     [Tooltip("Add an input action called Player/Boost")]
     public InputActionReference boostAction;
@@ -15,6 +15,9 @@ public class PlayerController : MonoBehaviour
     public InputActionReference turnLeftAction;
     [Tooltip("Add an input action called Player/TurnRight")]
     public InputActionReference turnRightAction;
+
+    [Header("Input Actions - VR")]
+    [Space(5)]
     [Tooltip("Add an input action called Player/TurnLeftXR")]
     public InputActionReference turnLeftActionXR;
     [Tooltip("Add an input action called Player/TurnRightXR")]
@@ -24,7 +27,17 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Add an input action called Player/RightGrabXR")]
     public InputActionReference rightGrabXR;
 
-    [Header("Ski Settings")]
+    [Header("Movement")]
+    [Space(5)]
+    [Tooltip("The speed at which the ski turns")]
+    [SerializeField]
+    private float skiTurnSpeed = 45f;
+
+    [Tooltip("The maximum speed of the ski in meters per second")]
+    [SerializeField]
+    private float maxSpeed = 20f;
+
+    [Header("Boost")]
     [Space(5)]
     [Tooltip("The force applied when boosting")]
     [SerializeField]
@@ -34,17 +47,26 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float boostCooldown = 1f;
 
-    [Tooltip("The maximum speed of the ski in meters per second")]
+    [Header("VR Boost")]
+    [Space(5)]
+    [Tooltip("Left controller object from the XR Origin")]
     [SerializeField]
-    private float maxSpeed = 20f;
+    private Transform leftHand;
 
-    [Tooltip("The speed at which the ski turns")]
+    [Tooltip("Right controller object from the XR Origin")]
     [SerializeField]
-    private float skiTurnSpeed = 45f;
+    private Transform rightHand;
 
-    [Tooltip("The sensitivity of the camera while testing")]
+    [Tooltip("Main camera object from the XR Origin")]
     [SerializeField]
-    private float cameraSensitivity = 10f;
+    private Transform head;
+
+    [Tooltip("Minimum downward hand speed (m/s) for both hands to count as a boost swing")]
+    [SerializeField]
+    private float swingSpeedThreshold = 1f;
+    [Tooltip("Which type of input to use for VR boost")]
+    [SerializeField]
+    private VRBoostControlTypes vrBoostControlType = VRBoostControlTypes.Both;
 
     [Header("Stabilization")]
     [Space(5)]
@@ -70,6 +92,12 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private LayerMask groundLayers;
 
+    [Header("Debug / Testing")]
+    [Space(5)]
+    [Tooltip("The sensitivity of the camera while testing")]
+    [SerializeField]
+    private float cameraSensitivity = 10f;
+
     #endregion
 
     #region Private Fields
@@ -79,6 +107,9 @@ public class PlayerController : MonoBehaviour
     private Vector3 originRaycastVector;
     private float turnInput;
     private float lastBoostTime = float.MinValue;
+    private float prevLeftRelY;
+    private float prevRightRelY;
+    private bool wasGripping;
 
     #endregion
 
@@ -98,6 +129,8 @@ public class PlayerController : MonoBehaviour
         Enable(turnRightAction);
         Enable(turnLeftActionXR);
         Enable(turnRightActionXR);
+        Enable(leftGrabXR);
+        Enable(rightGrabXR);
         boostAction.action.performed += OnBoost;
     }
 
@@ -108,12 +141,15 @@ public class PlayerController : MonoBehaviour
         Disable(turnRightAction);
         Disable(turnLeftActionXR);
         Disable(turnRightActionXR);
+        Disable(leftGrabXR);
+        Disable(rightGrabXR);
         boostAction.action.performed -= OnBoost;
     }
 
     private void Update()
     {
         SkiRotation();
+        SkiBoostVR();
         CameraRotatePC();
     }
 
@@ -148,10 +184,13 @@ public class PlayerController : MonoBehaviour
 
         turnInput = Mathf.Clamp(pc + vr, -1f, 1f);
     }
-
     public void OnBoost(InputAction.CallbackContext context)
     {
-        Boost(context);
+        if(vrBoostControlType == VRBoostControlTypes.PressButton||vrBoostControlType==VRBoostControlTypes.Both)
+        {
+            Boost();
+        }
+   
     }
 
     private void Enable(InputActionReference inputAction)
@@ -175,16 +214,44 @@ public class PlayerController : MonoBehaviour
         rb.MoveRotation(rb.rotation * turn);
     }
 
-    private void Boost(in InputAction.CallbackContext context)
+    private void Boost()
     {
-        if (!IsGrounded() || !context.performed || !rb) return;
+        if (!IsGrounded() || !rb) return;
         if (Time.time < lastBoostTime + boostCooldown) return;
         if (rb.linearVelocity.magnitude > maxSpeed) return;
 
         lastBoostTime = Time.time;
         rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
     }
+    private void SkiBoostVR()
+    {
+        if(vrBoostControlType == VRBoostControlTypes.PressButton)
+        {
+            return;
+        }
+        float leftGrab = leftGrabXR.action.ReadValue<float>();
+        float rightGrab = rightGrabXR.action.ReadValue<float>();
+        bool gripping = leftGrab > 0.5f && rightGrab > 0.5f;
+       
+        float leftRelY = leftHand.localPosition.y - head.localPosition.y;
+        float rightRelY = rightHand.localPosition.y - head.localPosition.y;
 
+        if (gripping && wasGripping && Time.deltaTime > 0f)
+        {
+            float leftDownSpeed = (prevLeftRelY - leftRelY) / Time.deltaTime;
+            float rightDownSpeed = (prevRightRelY - rightRelY) / Time.deltaTime;
+
+            if (leftDownSpeed > swingSpeedThreshold && rightDownSpeed > swingSpeedThreshold)
+            {
+                print($"Boosting (L: {leftDownSpeed:F1}, R: {rightDownSpeed:F1})");
+                Boost();
+            }
+        }
+
+        prevLeftRelY = leftRelY;
+        prevRightRelY = rightRelY;
+        wasGripping = gripping;
+    }
     private void MaxSpeed()
     {
         if (rb.linearVelocity.magnitude > maxSpeed)
@@ -248,7 +315,8 @@ public class PlayerController : MonoBehaviour
                 Vector3 pos = rb.position;
                 pos.y = hit.point.y + 0.2f;
                 rb.position = pos;
-                rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+                rb.AddForce(Vector3.up * 10f, ForceMode.Impulse);
+                //rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
                 print("Clip Prevented");
             }
         }
