@@ -154,6 +154,17 @@
                 },
                 {
                     "name": "",
+                    "id": "b84a7e21-3638-4fb4-88de-379249c3b74c",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Boost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "7684d313-6906-45fc-a989-200ec6590890",
                     "path": "<Keyboard>/a",
                     "interactions": "",
@@ -165,11 +176,33 @@
                 },
                 {
                     "name": "",
+                    "id": "ca1c72ff-ba20-4dbe-b754-7665d806562d",
+                    "path": "<Keyboard>/leftArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TurnLeft",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "db5b4380-29e7-4251-bf5a-2cae273d32fc",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
+                    "action": "TurnRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "817f1f8c-6df5-4dd7-a9a8-7b328ba68012",
+                    "path": "<Keyboard>/rightArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
                     "action": "TurnRight",
                     "isComposite": false,
                     "isPartOfComposite": false
