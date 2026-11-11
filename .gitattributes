@@ -173,3 +173,6 @@ LightingData.asset     binary
 Assets/Terrain/*.asset binary
 #Terrain/HardLevelTerrain/*.asset        filter=lfs diff=lfs merge=lfs -text
 Assets/Terrain/HardLevelTerrain/*.asset binary
+#Terrain/EasyTerrain/*.asset        filter=lfs diff=lfs merge=lfs -text
+Assets/Terrain/EasyTerrain/*.asset binary
+
