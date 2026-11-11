@@ -171,3 +171,5 @@ Packages/packages-lock.json linguist-generated
 LightingData.asset     binary
 #Terrain/*.asset        filter=lfs diff=lfs merge=lfs -text
 Assets/Terrain/*.asset binary
+#Terrain/HardLevelTerrain/*.asset        filter=lfs diff=lfs merge=lfs -text
+Assets/Terrain/HardLevelTerrain/*.asset binary
