@@ -68,6 +68,12 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private VRBoostControlTypes vrBoostControlType = VRBoostControlTypes.Both;
 
+    [Header("Breaking")]
+    [Space(5)]
+    [Tooltip("How strongly turning slows the ski")]
+    [SerializeField]
+    private float turnBrakeStrength = 0.5f;
+
     [Header("Stabilization")]
     [Space(5)]
     [Tooltip("Maximum tilt away from upright on the X-axis, in degrees")]
@@ -212,6 +218,15 @@ public class PlayerController : MonoBehaviour
         if (turnInput == 0f) return;
         Quaternion turn = Quaternion.Euler(0f, turnInput * skiTurnSpeed * Time.fixedDeltaTime, 0f);
         rb.MoveRotation(rb.rotation * turn);
+        Vector3 newDirectionSkiVector = turn * rb.linearVelocity;
+        rb.AddForce(newDirectionSkiVector - rb.linearVelocity, ForceMode.VelocityChange);
+        if (!IsGrounded()) return;
+
+        Vector3 flatVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+        if (flatVelocity.sqrMagnitude < 0.01f) return;
+
+        rb.AddForce(-flatVelocity * turnBrakeStrength * Mathf.Abs(turnInput), ForceMode.Acceleration);
+
     }
 
     private void Boost()
@@ -243,7 +258,6 @@ public class PlayerController : MonoBehaviour
 
             if (leftDownSpeed > swingSpeedThreshold && rightDownSpeed > swingSpeedThreshold)
             {
-                print($"Boosting (L: {leftDownSpeed:F1}, R: {rightDownSpeed:F1})");
                 Boost();
             }
         }

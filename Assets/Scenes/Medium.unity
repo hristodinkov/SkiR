@@ -491,9 +491,17 @@ PrefabInstance:
       value: 600
       objectReference: {fileID: 0}
     - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: maxTiltOnZAxis
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: turnLeftActionXR
       value: 
       objectReference: {fileID: 301812538219448939, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
+    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: turnBrakeStrength
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: turnRightActionXR
       value: 
@@ -501,6 +509,10 @@ PrefabInstance:
     - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: groundLayers.m_Bits
       value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 8738884498525246214, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: m_Constraints
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
