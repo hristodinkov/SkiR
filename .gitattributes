@@ -175,4 +175,7 @@ Assets/Terrain/*.asset binary
 Assets/Terrain/HardLevelTerrain/*.asset binary
 #Terrain/EasyTerrain/*.asset        filter=lfs diff=lfs merge=lfs -text
 Assets/Terrain/EasyTerrain/*.asset binary
+#Terrain/MediumTerrain/*.asset        filter=lfs diff=lfs merge=lfs -text
+Assets/Terrain/MediumTerrain/*.asset binary
+
 
