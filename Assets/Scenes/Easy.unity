@@ -131,17 +131,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3927511601802456055, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7500379698693733090, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6464.7974
+      value: 6622.0205
       objectReference: {fileID: 0}
     - target: {fileID: 7500379698693733090, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2425.1
+      value: 1700.1001
       objectReference: {fileID: 0}
     - target: {fileID: 7500379698693733090, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1498.0364
+      value: 1287.205
       objectReference: {fileID: 0}
     - target: {fileID: 7500379698693733090, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_LocalRotation.w
