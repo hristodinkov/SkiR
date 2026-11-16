@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.XR.OpenXR.NativeTypes;
 
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerController : MonoBehaviour
@@ -143,6 +144,7 @@ public class PlayerController : MonoBehaviour
     private float leanBaseline;
     private bool hasLeanBaseline;
     private float leanAnchor;
+    private float speed;
 
     #endregion
 
@@ -181,9 +183,11 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        
         SkiRotation();
         SkiBoostVR();
         CameraRotatePC();
+        speed = rb.linearVelocity.magnitude;
     }
 
     private void FixedUpdate()
