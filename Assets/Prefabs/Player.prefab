@@ -224,6 +224,13 @@ MonoBehaviour:
   head: {fileID: 4486800480305960360}
   swingSpeedThreshold: 1
   vrBoostControlType: 0
+  leanThreshold: 0.08
+  maxLean: 0.25
+  leanBoostAcceleration: 3
+  minDownhillSpeed: 1
+  baselineFollowForward: 0.1
+  baselineFollowBack: 2
+  turnBrakeStrength: 0.5
   maxTiltOnXAxis: 30
   maxTiltOnZAxis: 3
   airLevelingSpeed: 1
