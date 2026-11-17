@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.XR.OpenXR.NativeTypes;
 
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerController : MonoBehaviour
@@ -64,9 +65,33 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Minimum downward hand speed (m/s) for both hands to count as a boost swing")]
     [SerializeField]
     private float swingSpeedThreshold = 1f;
+
     [Tooltip("Which type of input to use for VR boost")]
     [SerializeField]
     private VRBoostControlTypes vrBoostControlType = VRBoostControlTypes.Both;
+
+    [Header("Lean Boost")]
+    [Space(5)]
+    [Tooltip("How far (meters) the head must move forward before the lean counts")]
+    [SerializeField] private float leanThreshold = 0.08f;
+
+    [Tooltip("Lean distance (meters) that gives the full boost")]
+    [SerializeField] private float maxLean = 0.25f;
+
+    [Tooltip("Forward acceleration at full lean (m/s²). Keep it small.")]
+    [SerializeField] private float leanBoostAcceleration = 2f;
+
+    [Tooltip("Minimum downhill speed (m/s) before leaning gives a boost")]
+    [SerializeField] private float minDownhillSpeed = 1f;
+
+    [Tooltip("How fast the neutral position follows a forward lean (per second)")]
+    [SerializeField] private float baselineFollowForward = 0.1f;
+
+    [Tooltip("How fast the neutral position follows the head moving back (per second)")]
+    [SerializeField] private float baselineFollowBack = 2f;
+
+    [Tooltip("The most (meters) the neutral position may creep forward past your real neutral. Keep it below Lean Threshold")]
+    [SerializeField] private float baselineFollowForwardMaximum = 0.05f;
 
     [Header("Breaking")]
     [Space(5)]
@@ -116,6 +141,10 @@ public class PlayerController : MonoBehaviour
     private float prevLeftRelY;
     private float prevRightRelY;
     private bool wasGripping;
+    private float leanBaseline;
+    private bool hasLeanBaseline;
+    private float leanAnchor;
+    private float speed;
 
     #endregion
 
@@ -154,9 +183,11 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        
         SkiRotation();
         SkiBoostVR();
         CameraRotatePC();
+        speed = rb.linearVelocity.magnitude;
     }
 
     private void FixedUpdate()
@@ -165,6 +196,8 @@ public class PlayerController : MonoBehaviour
         ApplyTurn();
         //MaxSpeed();
         KeepAboveGround();
+        UpdateLeanBaseline();
+        ApplyLeanBoost();
     }
 
     private void LateUpdate()
@@ -190,6 +223,7 @@ public class PlayerController : MonoBehaviour
 
         turnInput = Mathf.Clamp(pc + vr, -1f, 1f);
     }
+  
     public void OnBoost(InputAction.CallbackContext context)
     {
         if(vrBoostControlType == VRBoostControlTypes.PressButton||vrBoostControlType==VRBoostControlTypes.Both)
@@ -228,6 +262,7 @@ public class PlayerController : MonoBehaviour
         rb.AddForce(-flatVelocity * turnBrakeStrength * Mathf.Abs(turnInput), ForceMode.Acceleration);
 
     }
+    
 
     private void Boost()
     {
@@ -272,6 +307,61 @@ public class PlayerController : MonoBehaviour
         {
             rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
         }
+    }
+    private float GetHeadForwardOffset()
+    {
+        return head.localPosition.z;
+    }
+    private void UpdateLeanBaseline()
+    {
+        if (head == null) return;
+
+        float offset = GetHeadForwardOffset();
+
+        if (!hasLeanBaseline)
+        {
+            leanBaseline = offset;
+            leanAnchor = offset;
+            hasLeanBaseline = true;
+            return;
+        }
+
+        if (offset < leanAnchor)
+        {
+            leanAnchor = offset;
+        }
+           
+        float rate;
+        if (offset < leanBaseline)
+        {
+            rate = baselineFollowBack;
+        }
+        else
+        {
+            rate = baselineFollowForward;
+        }
+
+        leanBaseline = Mathf.Lerp(leanBaseline, offset, rate * Time.fixedDeltaTime);
+
+        leanBaseline = Mathf.Min(leanBaseline, leanAnchor + baselineFollowForwardMaximum);
+    }
+
+    private void ApplyLeanBoost()
+    {
+        if (head == null || !hasLeanBaseline) return;
+        if (!IsGrounded()) return;
+        if (rb.linearVelocity.y > -minDownhillSpeed) return;   
+        if (rb.linearVelocity.magnitude > maxSpeed) return;
+
+        float lean = GetHeadForwardOffset() - leanBaseline;
+        float amount = Mathf.InverseLerp(leanThreshold, maxLean, lean); // 0 to 1
+        if (amount <= 0f) return;
+
+        print($"Lean boost applied: {amount}");
+        Vector3 flatForward = Vector3.ProjectOnPlane(transform.forward, Vector3.up).normalized;
+        rb.AddForce(flatForward * amount * leanBoostAcceleration, ForceMode.Acceleration);
+
+        //rb.AddForce(transform.forward * amount * leanBoostAcceleration, ForceMode.Acceleration);
     }
 
     #endregion
