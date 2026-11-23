@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: f4ac76ce55ae483439e3d0d8fb3b170d
+labels:
+- 3d
+- cartoon
+- prop
+- enviroment
+- natural
+- snow
+- ski
+- winter
+- sports
+- vibrant
+- gothic
+- stone
+- tree
+timeCreated: 1438037956
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/prefabs/tape1.prefab
+  uploadId: 74462
