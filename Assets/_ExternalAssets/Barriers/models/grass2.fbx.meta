@@ -1,0 +1,171 @@
+fileFormatVersion: 2
+guid: 18f5c33ecec1bc24da6180df40628659
+labels:
+- 3d
+- cartoon
+- prop
+- enviroment
+- natural
+- snow
+- ski
+- winter
+- sports
+- vibrant
+- gothic
+- stone
+- tree
+timeCreated: 1438038791
+licenseType: Store
+ModelImporter:
+  serializedVersion: 18
+  fileIDToRecycleName:
+    100000: Cube
+    100002: Cube.001
+    100004: Cube.003
+    100006: fern
+    100008: flax
+    100010: //RootNode
+    100012: Icosphere.001
+    100014: Icosphere.002
+    100016: Icosphere.003
+    100018: Plane
+    100020: Plane.001
+    100022: Plane.002
+    100024: Plane.003
+    100026: rock 1
+    100028: rock 2
+    100030: Sun
+    100032: Wheelie Bin
+    400000: Cube
+    400002: Cube.001
+    400004: Cube.003
+    400006: fern
+    400008: flax
+    400010: //RootNode
+    400012: Icosphere.001
+    400014: Icosphere.002
+    400016: Icosphere.003
+    400018: Plane
+    400020: Plane.001
+    400022: Plane.002
+    400024: Plane.003
+    400026: rock 1
+    400028: rock 2
+    400030: Sun
+    400032: Wheelie Bin
+    2300000: Cube
+    2300002: Cube.001
+    2300004: Cube.003
+    2300006: fern
+    2300008: flax
+    2300010: Icosphere.001
+    2300012: Icosphere.002
+    2300014: Icosphere.003
+    2300016: Plane
+    2300018: Plane.001
+    2300020: Plane.002
+    2300022: Plane.003
+    2300024: rock 1
+    2300026: rock 2
+    2300028: Wheelie Bin
+    2300030: //RootNode
+    3300000: Cube
+    3300002: Cube.001
+    3300004: Cube.003
+    3300006: fern
+    3300008: flax
+    3300010: Icosphere.001
+    3300012: Icosphere.002
+    3300014: Icosphere.003
+    3300016: Plane
+    3300018: Plane.001
+    3300020: Plane.002
+    3300022: Plane.003
+    3300024: rock 1
+    3300026: rock 2
+    3300028: Wheelie Bin
+    3300030: //RootNode
+    4300000: Icosphere.003
+    4300002: Icosphere.002
+    4300004: Icosphere.001
+    4300006: Plane.003
+    4300008: Plane.002
+    4300010: Plane.001
+    4300012: Plane
+    4300014: Wheelie Bin
+    4300016: Cube.001
+    4300018: Cube
+    4300020: flax
+    4300022: fern
+    4300024: rock 1
+    4300026: rock 2
+    4300028: Cube.003
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/models/grass2.fbx
+  uploadId: 74462

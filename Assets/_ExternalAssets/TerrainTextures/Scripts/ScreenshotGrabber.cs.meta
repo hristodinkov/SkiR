@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5707ff0c31756ff46a4b45dc0c43b798
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301395
+  packageName: 60 Snow & Ice Terrain (4k) Seamless Textures Materials - Vol. 2
+  packageVersion: 1.0.0
+  assetPath: Assets/4k Terrain Vol 2 - Dude Fuel/Scripts/ScreenshotGrabber.cs
+  uploadId: 705246

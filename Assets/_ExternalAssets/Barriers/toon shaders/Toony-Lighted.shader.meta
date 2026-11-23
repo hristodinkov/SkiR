@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 80ca7955a3fc408418ac3046e6f203f3
+timeCreated: 1429275028
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/toon shaders/Toony-Lighted.shader
+  uploadId: 74462
