@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 198fdece311f8d14398f9e344226c767
+labels:
+- cartoon
+- 3d
+- gothic
+- enviroment
+- natural
+- stone
+- tree
+- vibrant
+- winter
+- ski
+- sports
+- snow
+- prop
+timeCreated: 1427717663
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/skybox.mat
+  uploadId: 74462

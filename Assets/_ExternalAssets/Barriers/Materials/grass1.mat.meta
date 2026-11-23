@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 988fd7fd6fdbf9a4f811e5f41a6ed8fe
+labels:
+- cartoon
+- 3d
+- gothic
+- enviroment
+- natural
+- stone
+- tree
+- vibrant
+- winter
+- ski
+- sports
+- snow
+- prop
+timeCreated: 1438038791
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/Materials/grass1.mat
+  uploadId: 74462
