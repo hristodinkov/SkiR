@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9b6d96294682141479f04991f7c8a812
+timeCreated: 1429275029
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/toon shaders/toonAlpha.shader
+  uploadId: 74462

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 1f5d1cc610586c34498a385e0259f4fd
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 142750
+  packageName: Winter Environment - Nature Pack
+  packageVersion: 3.0
+  assetPath: Assets/ANGRY MESH/Nature Pack - Common/Shaders/Unity Standard/Tree Bark
+    Snow.shader
+  uploadId: 784240
