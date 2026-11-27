@@ -127,6 +127,7 @@ GameObject:
   - component: {fileID: 2723695149061215014}
   - component: {fileID: 1201372987352777651}
   - component: {fileID: 2915713740756263609}
+  - component: {fileID: 5794773051262617245}
   m_Layer: 2
   m_Name: Player
   m_TagString: Untagged
@@ -217,11 +218,11 @@ MonoBehaviour:
   turnLeftActionXR: {fileID: 301812538219448939, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   turnRightActionXR: {fileID: -1120509763293526469, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   skiTurnSpeed: 30
-  maxSpeed: 20
-  boostForce: 300
+  maxSpeed: 500
+  boostForce: 200
   boostCooldown: 1
   vrBoostControlType: 0
-  turnBrakeStrength: 0.5
+  turnBrakeStrength: 0.25
   groundCheckDistance: 1
   groundLayers:
     serializedVersion: 2
@@ -277,6 +278,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DebugCameraRotate
   cameraSensitivity: 10
+--- !u!114 &5794773051262617245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3927511601802456055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f86e9ff268ce5e64baf3de29c3ef6c1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkiGrip
+  gripStiffness: 8
+  maxGripAcceleration: 20
+  skidBrake: 6
 --- !u!1 &4897798310427344874
 GameObject:
   m_ObjectHideFlags: 0
@@ -538,6 +554,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6395822625588595298}
     - targetCorrespondingSourceObject: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2638966947998104755}
@@ -547,6 +566,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
   m_PrefabInstance: {fileID: 4486800479923561178}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2995799551172676855 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 4486800479923561178}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6395822625588595298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2995799551172676855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a656ac388f1b1f47985dd3a1c4840ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeepUpright
 --- !u!4 &4486800479722583498 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 202364688, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
