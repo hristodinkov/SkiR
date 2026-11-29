@@ -1,0 +1,248 @@
+fileFormatVersion: 2
+guid: e77abc5db1bed95448921b1eb642bff5
+labels:
+- 3d
+- cartoon
+- prop
+- enviroment
+- natural
+- snow
+- ski
+- winter
+- sports
+- vibrant
+- gothic
+- stone
+- tree
+timeCreated: 1438037514
+licenseType: Store
+ModelImporter:
+  serializedVersion: 18
+  fileIDToRecycleName:
+    100000: bin1
+    100002: cafeRoom
+    100004: //RootNode
+    100006: car1
+    100008: carWindow1
+    100010: carWindow1.001
+    100012: fence1
+    100014: fence2
+    100016: glassDoor
+    100018: largerock
+    100020: lookout
+    100022: lookout DOOR
+    100024: mountain1
+    100026: pole
+    100028: reception
+    100030: road mark
+    100032: road mark2
+    100034: rockpilesmall
+    100036: skiGearrack
+    100038: skiGearRoom.001
+    100040: snowPile
+    100042: Sun
+    100044: Sun.001
+    100046: town terrrain1.001
+    100048: town terrrain1.002
+    100050: town terrrain1.003
+    100052: town terrrain1.004
+    100054: town terrrain1.005
+    100056: town terrrain1.006
+    100058: town terrrain1.007
+    100060: town terrrain1.008
+    100062: town terrrain1.009
+    100064: wall1
+    400000: bin1
+    400002: cafeRoom
+    400004: //RootNode
+    400006: car1
+    400008: carWindow1
+    400010: carWindow1.001
+    400012: fence1
+    400014: fence2
+    400016: glassDoor
+    400018: largerock
+    400020: lookout
+    400022: lookout DOOR
+    400024: mountain1
+    400026: pole
+    400028: reception
+    400030: road mark
+    400032: road mark2
+    400034: rockpilesmall
+    400036: skiGearrack
+    400038: skiGearRoom.001
+    400040: snowPile
+    400042: Sun
+    400044: Sun.001
+    400046: town terrrain1.001
+    400048: town terrrain1.002
+    400050: town terrrain1.003
+    400052: town terrrain1.004
+    400054: town terrrain1.005
+    400056: town terrrain1.006
+    400058: town terrrain1.007
+    400060: town terrrain1.008
+    400062: town terrrain1.009
+    400064: wall1
+    2300000: bin1
+    2300002: cafeRoom
+    2300004: car1
+    2300006: carWindow1
+    2300008: carWindow1.001
+    2300010: fence1
+    2300012: fence2
+    2300014: glassDoor
+    2300016: largerock
+    2300018: lookout
+    2300020: lookout DOOR
+    2300022: mountain1
+    2300024: pole
+    2300026: reception
+    2300028: road mark
+    2300030: road mark2
+    2300032: rockpilesmall
+    2300034: skiGearrack
+    2300036: skiGearRoom.001
+    2300038: snowPile
+    2300040: town terrrain1.001
+    2300042: town terrrain1.002
+    2300044: town terrrain1.003
+    2300046: town terrrain1.004
+    2300048: town terrrain1.005
+    2300050: town terrrain1.006
+    2300052: town terrrain1.007
+    2300054: town terrrain1.008
+    2300056: town terrrain1.009
+    2300058: wall1
+    2300060: //RootNode
+    3300000: bin1
+    3300002: cafeRoom
+    3300004: car1
+    3300006: carWindow1
+    3300008: carWindow1.001
+    3300010: fence1
+    3300012: fence2
+    3300014: glassDoor
+    3300016: largerock
+    3300018: lookout
+    3300020: lookout DOOR
+    3300022: mountain1
+    3300024: pole
+    3300026: reception
+    3300028: road mark
+    3300030: road mark2
+    3300032: rockpilesmall
+    3300034: skiGearrack
+    3300036: skiGearRoom.001
+    3300038: snowPile
+    3300040: town terrrain1.001
+    3300042: town terrrain1.002
+    3300044: town terrrain1.003
+    3300046: town terrrain1.004
+    3300048: town terrrain1.005
+    3300050: town terrrain1.006
+    3300052: town terrrain1.007
+    3300054: town terrrain1.008
+    3300056: town terrrain1.009
+    3300058: wall1
+    3300060: //RootNode
+    4300000: carWindow1.001
+    4300002: carWindow1
+    4300004: lookout DOOR
+    4300006: lookout
+    4300008: car1
+    4300010: bin1
+    4300012: wall1
+    4300014: road mark2
+    4300016: fence2
+    4300018: road mark
+    4300020: town terrrain1.009
+    4300022: town terrrain1.008
+    4300024: town terrrain1.007
+    4300026: skiGearRoom.001
+    4300028: reception
+    4300030: town terrrain1.006
+    4300032: town terrrain1.005
+    4300034: skiGearrack
+    4300036: fence1
+    4300038: pole
+    4300040: town terrrain1.004
+    4300042: town terrrain1.003
+    4300044: mountain1
+    4300046: town terrrain1.001
+    4300048: town terrrain1.002
+    4300050: glassDoor
+    4300052: cafeRoom
+    4300054: largerock
+    4300056: snowPile
+    4300058: rockpilesmall
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/models/car.fbx
+  uploadId: 74462

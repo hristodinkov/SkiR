@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 8a884bf9dc838384a9d1f0429e6366ac
+labels:
+- 3d
+- cartoon
+- prop
+- enviroment
+- natural
+- snow
+- ski
+- winter
+- sports
+- vibrant
+- gothic
+- stone
+- tree
+timeCreated: 1438037961
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/prefabs/rocksPile.prefab
+  uploadId: 74462

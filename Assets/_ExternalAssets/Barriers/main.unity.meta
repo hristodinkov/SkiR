@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: dabba48ffaa460046bc3fa8f8abc3710
+labels:
+- cartoon
+- 3d
+- gothic
+- enviroment
+- natural
+- stone
+- tree
+- vibrant
+- winter
+- ski
+- sports
+- snow
+- prop
+timeCreated: 1427717607
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 42585
+  packageName: Cartoon Style Ski Field + Snow Assets
+  packageVersion: 1.0
+  assetPath: Assets/snow/main.unity
+  uploadId: 74462
