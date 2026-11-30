@@ -37,6 +37,7 @@ Transform:
   - {fileID: 1543070802843469984}
   - {fileID: 1319746309}
   - {fileID: 8366379412631108205}
+  - {fileID: 3342678800616130748}
   m_Father: {fileID: 1680501587}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4778211696441940833
@@ -226,6 +227,7 @@ Transform:
   - {fileID: 8393186890254128703}
   - {fileID: 2449787133337329436}
   - {fileID: 6528530117482412838}
+  - {fileID: 2933686413475546462}
   m_Father: {fileID: 1680501587}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &5663893676086941514
@@ -1894,6 +1896,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Left Controller Visual
       objectReference: {fileID: 0}
+    - target: {fileID: 8758423527188247893, guid: 1392f805216c47742996d4742c80721c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2308,6 +2314,146 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6803edce0201f574f923fd9d10e5b30a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1001 &2934318124410230758
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1670256625}
+    m_Modifications:
+    - target: {fileID: 1430617326496698, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_Name
+      value: Ski Pole 48 Inch RIGHT Opt 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+--- !u!4 &2933686413475546462 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+  m_PrefabInstance: {fileID: 2934318124410230758}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3345561402967054852
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 202364688}
+    m_Modifications:
+    - target: {fileID: 1430617326496698, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_Name
+      value: Ski Pole 48 Inch RIGHT Opt 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+--- !u!4 &3342678800616130748 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4018674112385720, guid: 3e8e0bf034ff54e4fb0eff8eff88207a, type: 3}
+  m_PrefabInstance: {fileID: 3345561402967054852}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4338235989863673259
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2783,6 +2929,10 @@ PrefabInstance:
     - target: {fileID: 4283425761326543017, guid: 9f3369e30fbd31f4bb596b1a99babe83, type: 3}
       propertyPath: m_Name
       value: Right Controller Visual
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283425761326543017, guid: 9f3369e30fbd31f4bb596b1a99babe83, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
