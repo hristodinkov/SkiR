@@ -49,7 +49,6 @@ GameObject:
   - component: {fileID: 2071347260458792309}
   - component: {fileID: 6924887314400406100}
   - component: {fileID: 5737099661189559653}
-  - component: {fileID: 7187221385565324972}
   - component: {fileID: 8446582126140933870}
   m_Layer: 2
   m_Name: Player 1
@@ -66,7 +65,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1104131513875988757}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.98142093, z: -0, w: -0.19186728}
+  m_LocalRotation: {x: -0, y: -0.98142016, z: 0, w: -0.19187088}
   m_LocalPosition: {x: 1550.9078, y: 762.18, z: 1362.431}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -189,19 +188,6 @@ MonoBehaviour:
   baselineFollowForward: 0.1
   baselineFollowBack: 2
   baselineFollowForwardMaximum: 0.05
---- !u!114 &7187221385565324972
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1104131513875988757}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 70303d0161c6bfa46bc3671ff539d3c0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DebugCameraRotate
-  cameraSensitivity: 10
 --- !u!114 &8446582126140933870
 MonoBehaviour:
   m_ObjectHideFlags: 0
