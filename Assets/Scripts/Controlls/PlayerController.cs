@@ -1,6 +1,8 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.XR;
 /// <summary>
 /// Core of the ski player: turning, button boost, speed info and the ground check.
 /// Other components (SkiSwingBoost, SkiLeanBoost, SkiStabilizer) read shared state from here.
@@ -66,6 +68,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private LayerMask groundLayers;
 
+    [Header("Debug")]
+    [Space(5)]
+    public List<GameObject> skiPlaceholders;
+   
     #endregion
 
     #region Private Fields
@@ -96,6 +102,13 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         originRaycastVector = Vector3.up * 0.1f;
+        if(!XRSettings.isDeviceActive)
+        {
+            foreach(GameObject ski in skiPlaceholders)
+            {
+                ski.SetActive(true);
+            }
+        }
     }
 
     private void OnEnable()
