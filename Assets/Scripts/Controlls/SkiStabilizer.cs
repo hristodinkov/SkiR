@@ -19,6 +19,9 @@ public class SkiStabilizer : MonoBehaviour
     [Tooltip("How fast the player go back to base rotation of (0,y,0)")]
     [SerializeField]
     private float airLevelingSpeed = 3f;
+    [Tooltip("Prevents player from clipping. WARNING: If you collide with trees, rocks and bushes you may be teleported to the top of the object")]
+    [SerializeField]
+    private bool preventCliping;
 
     private PlayerController controller;
     private Rigidbody rb;
@@ -72,6 +75,7 @@ public class SkiStabilizer : MonoBehaviour
 
     private void KeepAboveGround()
     {
+        if (!preventCliping) return;
         Vector3 start = rb.position + Vector3.up * 50f;
 
         if (Physics.Raycast(start, Vector3.down, out RaycastHit hit, 200f, controller.GroundLayers))
