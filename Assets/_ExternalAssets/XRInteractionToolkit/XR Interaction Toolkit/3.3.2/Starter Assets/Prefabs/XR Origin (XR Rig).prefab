@@ -1109,6 +1109,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SmoothFollow
   target: {fileID: 0}
   smoothTimeY: 0.35
+  followYaw: 1
+  yawSmoothTime: 0.05
 --- !u!114 &7828329081614569956
 MonoBehaviour:
   m_ObjectHideFlags: 0
