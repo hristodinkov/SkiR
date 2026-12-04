@@ -13222,14 +13222,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: cameraSensitivity
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 8222521872223498933, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-      propertyPath: groundLayers.m_Bits
-      value: 64
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
