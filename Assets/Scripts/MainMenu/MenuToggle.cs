@@ -8,8 +8,9 @@ public class MenuToggle : MonoBehaviour
     [SerializeField] private Transform head;
     [SerializeField] private float distance = 1.5f;
     [SerializeField] private bool pauseGame = true;
+    [SerializeField] private GameObject[] menuInteractors; 
 
-    private void onEnable()
+    private void OnEnable()
     {
         menuAction.action.Enable();
         menuAction.action.performed += OnMenuPressed;
@@ -28,9 +29,10 @@ public class MenuToggle : MonoBehaviour
     private void OnMenuPressed(InputAction.CallbackContext context)
     {
         SetMenu(!worldCanvas.activeSelf);
+        Debug.Log("Menu pressed");
     }
 
-    private void SetMenu(bool open)
+    public void SetMenu(bool open)
     {
         if (open)
         {
@@ -42,11 +44,22 @@ public class MenuToggle : MonoBehaviour
             worldCanvas.transform.rotation = Quaternion.LookRotation(forward);
         }
         worldCanvas.SetActive(open);
+        foreach (GameObject menuInteractor in menuInteractors)
+            menuInteractor.SetActive(open);
+        Time.timeScale = (open && pauseGame) ? 0 : 1;
+    }
+
+    private void OnDestroy()
+    {
+        Time.timeScale = 1;
     }
 
     // Update is called once per frame
-    void Update()
+    private void Update()
     {
+        if (Keyboard.current != null && Keyboard.current.mKey.wasPressedThisFrame)
+            SetMenu(!worldCanvas.activeSelf);
+        
         
     }
 }
