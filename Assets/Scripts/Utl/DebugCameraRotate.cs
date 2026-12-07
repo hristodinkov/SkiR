@@ -11,14 +11,10 @@ public class DebugCameraRotate : MonoBehaviour
     [Tooltip("The sensitivity of the camera while testing")]
     [SerializeField]
     private float cameraSensitivity = 10f;
-
+    [SerializeField]
     private Camera playerCamera;
 
-    private void Awake()
-    {
-        playerCamera = GetComponentInChildren<Camera>();
-    }
-
+  
     private void Update()
     {
         if (Mouse.current is not null && Mouse.current.rightButton.isPressed)
