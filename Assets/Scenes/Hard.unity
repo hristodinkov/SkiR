@@ -19103,7 +19103,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 228603738143683855, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 551812618126633438, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_text
@@ -19127,7 +19127,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4477168798817193680, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5417707877590759955, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_text
@@ -19143,7 +19143,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5838155462648912815, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6166564136691855687, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
