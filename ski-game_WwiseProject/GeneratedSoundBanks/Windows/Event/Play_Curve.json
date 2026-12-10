@@ -1,0 +1,46 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3485936003",
+    "Type": "Event",
+    "GUID": "{FB591A9D-36BE-43BE-9196-4724EBA835B4}",
+    "Language": "SFX",
+    "Hash": "{78A9262D-DB53-FDF2-68CB-291EEC5B836A}",
+    "ObjectPath": "Play_Curve",
+    "ShortName": "Play_Curve",
+    "Path": "Event/Play_Curve.bnk",
+    "Media": [
+     {
+      "Id": "1048515706",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "carving_test.wav",
+      "Path": "Media/1048515706.wem",
+      "CachePath": "B1/{B1CAC1CA-EA52-B93A-431E-096C1A273036}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3485936003",
+      "Name": "Play_Curve",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Curve",
+      "GUID": "{FB591A9D-36BE-43BE-9196-4724EBA835B4}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1048515706"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A10C2CBA-8C4A-CEF1-280F-74981C09367C}"
+ }
+}
