@@ -8,21 +8,21 @@
    {
     "Id": "3485936003",
     "Type": "Event",
-    "GUID": "{FB591A9D-36BE-43BE-9196-4724EBA835B4}",
+    "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
     "Language": "SFX",
-    "Hash": "{78A9262D-DB53-FDF2-68CB-291EEC5B836A}",
+    "Hash": "{BED19E56-B30D-C356-B3F6-AF3B0361B4BD}",
     "ObjectPath": "Play_Curve",
     "ShortName": "Play_Curve",
     "Path": "Event/Play_Curve.bnk",
     "Media": [
      {
-      "Id": "1048515706",
+      "Id": "881638343",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Loose",
       "ShortName": "carving_test.wav",
-      "Path": "Media/1048515706.wem",
-      "CachePath": "B1/{B1CAC1CA-EA52-B93A-431E-096C1A273036}.wem"
+      "Path": "Media/881638343.wem",
+      "CachePath": "28/{2824BDA4-17C0-671F-B0E5-44949E55306D}.wem"
      }
     ],
     "Events": [
@@ -30,17 +30,19 @@
       "Id": "3485936003",
       "Name": "Play_Curve",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Curve",
-      "GUID": "{FB591A9D-36BE-43BE-9196-4724EBA835B4}",
-      "DurationType": "Infinite",
+      "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.7018",
+      "DurationMax": "3.7018",
       "MediaRefs": [
        {
-        "Id": "1048515706"
+        "Id": "881638343"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{4EEB43BA-F706-FC71-D31D-D2FB0EB6EDF3}"
+  "FileHash": "{C6E3E843-E6CB-76F1-475A-57F8C6C92171}"
  }
 }
