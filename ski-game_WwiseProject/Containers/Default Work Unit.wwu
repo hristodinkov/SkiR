@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D0A4F791-7834-4C3C-8814-590FE5F4F256}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{D0A4F791-7834-4C3C-8814-590FE5F4F256}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D0A4F791-7834-4C3C-8814-590FE5F4F256}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="carving" ID="{A50384BC-2221-4C15-8BD3-AAE5B6912DBD}" ShortID="352961467">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BF64A83E-6524-4122-8196-FECFAE1EE9BB}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E5ABCD2F-260D-4695-8CAA-2068D8DD487E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="carving" ID="{306D8799-B696-40E6-AB5A-8690DBD97E37}">
+							<Language>SFX</Language>
+							<AudioFile>carving.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="9287085"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="carving" ID="{306D8799-B696-40E6-AB5A-8690DBD97E37}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>
