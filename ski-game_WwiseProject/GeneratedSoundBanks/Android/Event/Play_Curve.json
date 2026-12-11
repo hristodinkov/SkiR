@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3485936003",
+    "Type": "Event",
+    "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
+    "Language": "SFX",
+    "Hash": "{BED19E56-B30D-C356-B3F6-AF3B0361B4BD}",
+    "ObjectPath": "Play_Curve",
+    "ShortName": "Play_Curve",
+    "Path": "Event/Play_Curve.bnk",
+    "Media": [
+     {
+      "Id": "881638343",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "carving_test.wav",
+      "Path": "Media/881638343.wem",
+      "CachePath": "28/{2824BDA4-17C0-671F-B0E5-44949E55306D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3485936003",
+      "Name": "Play_Curve",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Curve",
+      "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.7018",
+      "DurationMax": "3.7018",
+      "MediaRefs": [
+       {
+        "Id": "881638343"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A169CE2B-8E2B-FE91-7440-6F6EBAEA136F}"
+ }
+}
