@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4990798506105909948}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: Ski
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 4672816436503983298}
   - component: {fileID: 7275276490485543208}
   - component: {fileID: 259795751271273806}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: PCDebugCube2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -143,7 +143,7 @@ GameObject:
   - component: {fileID: 5737099661189559653}
   - component: {fileID: 8446582126140933870}
   - component: {fileID: 5121347496816095133}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: Player 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -327,7 +327,7 @@ GameObject:
   - component: {fileID: 8944485850565436959}
   - component: {fileID: 885843863696310138}
   - component: {fileID: 275996245854765668}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: leftSki
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -439,7 +439,7 @@ GameObject:
   - component: {fileID: 5369048445491210522}
   - component: {fileID: 3377725055841605142}
   - component: {fileID: 663541653282251419}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: rightSki
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -550,7 +550,7 @@ GameObject:
   - component: {fileID: 3239123262437980516}
   - component: {fileID: 3021762037281796067}
   - component: {fileID: 3051340285605629732}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: PCDebugCube1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -642,6 +642,10 @@ PrefabInstance:
       value: Snow_02
       objectReference: {fileID: 0}
     - target: {fileID: 1700905184741528, guid: 1c9231bcd53546048b5067bc23b636c5, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1700905184741528, guid: 1c9231bcd53546048b5067bc23b636c5, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -725,7 +729,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1869232639311138, guid: a2ee44004aa51424cbe79e7c2d199782, type: 3}
       propertyPath: m_Layer
-      value: 2
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4897326651375656, guid: a2ee44004aa51424cbe79e7c2d199782, type: 3}
       propertyPath: m_LocalScale.x
@@ -807,7 +811,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1851861830849850, guid: 7194298012fe87943b225e9f80790f46, type: 3}
       propertyPath: m_Layer
-      value: 2
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4607137024182252, guid: 7194298012fe87943b225e9f80790f46, type: 3}
       propertyPath: m_LocalScale.x
@@ -886,6 +890,10 @@ PrefabInstance:
     - target: {fileID: 1149816396877346, guid: 7bab01556f4f9ec49a0b79e73794c88c, type: 3}
       propertyPath: m_Name
       value: Snow_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1149816396877346, guid: 7bab01556f4f9ec49a0b79e73794c88c, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1149816396877346, guid: 7bab01556f4f9ec49a0b79e73794c88c, type: 3}
       propertyPath: m_IsActive

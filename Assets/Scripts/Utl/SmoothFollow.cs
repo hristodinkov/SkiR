@@ -39,5 +39,6 @@ public class SmoothFollow : MonoBehaviour
             }
             transform.rotation = Quaternion.Euler(0f, newYaw, 0f);
         }
+       
     }
 }

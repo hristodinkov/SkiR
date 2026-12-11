@@ -198,7 +198,7 @@ public class PlayerController : MonoBehaviour
         rb.AddForce(-flatVelocity * turnBrakeStrength * Mathf.Abs(turnInput), ForceMode.Acceleration);
     }
 
-    /// <summary>Applies a boost impulse. Also called by SkiSwingBoost.</summary>
+   
     public void Boost()
     {
         if (!rb || !IsGrounded()) return;
