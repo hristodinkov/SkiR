@@ -14,6 +14,39 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_Curve" ID="{99D6177E-F616-4DBF-B531-5576217AD1C5}">
+					<ChildrenList>
+						<Action Name="" ID="{735C2967-2EC9-44DE-984E-2548E003145F}" ShortID="715803742">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="carving_test" ID="{5B84554C-2F78-41F2-A800-B1748AC12D26}" WorkUnitID="{EBAF0993-F61A-47FA-B1D9-2C0CD5DF4BF2}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_carving_background" ID="{944767D8-08B4-4AE1-80DE-2D7BF301CB5F}">
+					<ChildrenList>
+						<Action Name="" ID="{6B7A3F31-B555-4332-8D4A-9A9B597EA8F5}" ShortID="966692298">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="carving_background" ID="{4462F91C-EAC3-43B5-AB27-9CF5829809EA}" WorkUnitID="{EBAF0993-F61A-47FA-B1D9-2C0CD5DF4BF2}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_ski_poles_in_snow" ID="{869F4FF4-CD52-4CD7-909A-D1F27258FEE4}">
+					<ChildrenList>
+						<Action Name="" ID="{3675BFDB-61F1-49E4-B442-570E9A2DA42A}" ShortID="465590484">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ski_poles_in_snow" ID="{1E813A76-B5B9-43EF-9023-31A45143E2E8}" WorkUnitID="{EBAF0993-F61A-47FA-B1D9-2C0CD5DF4BF2}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

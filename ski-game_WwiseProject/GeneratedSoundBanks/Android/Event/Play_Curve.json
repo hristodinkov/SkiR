@@ -8,9 +8,9 @@
    {
     "Id": "3485936003",
     "Type": "Event",
-    "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
+    "GUID": "{99D6177E-F616-4DBF-B531-5576217AD1C5}",
     "Language": "SFX",
-    "Hash": "{BED19E56-B30D-C356-B3F6-AF3B0361B4BD}",
+    "Hash": "{B2FD1C32-4411-0B91-9C56-1E71BF9D6383}",
     "ObjectPath": "Play_Curve",
     "ShortName": "Play_Curve",
     "Path": "Event/Play_Curve.bnk",
@@ -30,7 +30,7 @@
       "Id": "3485936003",
       "Name": "Play_Curve",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Curve",
-      "GUID": "{00531A03-9AF0-48F2-BD3C-FB0F4D53776D}",
+      "GUID": "{99D6177E-F616-4DBF-B531-5576217AD1C5}",
       "DurationType": "OneShot",
       "DurationMin": "3.7018",
       "DurationMax": "3.7018",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{A169CE2B-8E2B-FE91-7440-6F6EBAEA136F}"
+  "FileHash": "{2D04F23B-907E-A85C-4939-EA665DD95297}"
  }
 }

@@ -13,9 +13,16 @@ namespace AK
 {
     namespace EVENTS
     {
+        static const AkUniqueID PLAY_CARVING_BACKGROUND = 3076691261U;
         static const AkUniqueID PLAY_CURVE = 3485936003U;
+        static const AkUniqueID PLAY_SKI_POLES_IN_SNOW = 1341097685U;
         static const AkUniqueID PLAY_WIND = 1020223172U;
     } // namespace EVENTS
+
+    namespace GAME_PARAMETERS
+    {
+        static const AkUniqueID PLAYERSPEED = 1493153371U;
+    } // namespace GAME_PARAMETERS
 
     namespace BANKS
     {

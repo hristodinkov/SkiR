@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{F22DF583-FB3A-4910-8AF6-D64DB54A7366}",
     "Language": "SFX",
-    "Hash": "{EAE1AC51-8912-38B9-66D7-C877A4CEE4CB}",
+    "Hash": "{44B42DDB-39F8-F909-3224-0E52A3EA5C59}",
     "ObjectPath": "Play_Wind",
     "ShortName": "Play_Wind",
     "Path": "Event/Play_Wind.bnk",
@@ -22,7 +22,7 @@
       "Location": "Loose",
       "ShortName": "Soundly Audio\\Wind, General, Gusts, Snow, Rustling, Howling 02 SND11624.wav",
       "Path": "Media/213329651.wem",
-      "CachePath": "93/{93E83AE4-CB91-564F-F482-1767C2DD39E6}.wem"
+      "CachePath": "87/{8715AE09-DBF7-D6C3-B530-ACEE92C043C5}.wem"
      }
     ],
     "Events": [
@@ -31,9 +31,7 @@
       "Name": "Play_Wind",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Wind",
       "GUID": "{F22DF583-FB3A-4910-8AF6-D64DB54A7366}",
-      "DurationType": "OneShot",
-      "DurationMin": "143.124",
-      "DurationMax": "143.124",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "213329651"
@@ -43,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{3CDDB35B-7613-7A23-2F21-87E765920F0F}"
+  "FileHash": "{CF4E2131-26CD-077C-853F-06480D1DFF28}"
  }
 }

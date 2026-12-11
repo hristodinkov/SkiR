@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1341097685",
+    "Type": "Event",
+    "GUID": "{869F4FF4-CD52-4CD7-909A-D1F27258FEE4}",
+    "Language": "SFX",
+    "Hash": "{E102117F-0993-269F-FC7F-4EA272D6B03F}",
+    "ObjectPath": "Play_ski_poles_in_snow",
+    "ShortName": "Play_ski_poles_in_snow",
+    "Path": "Event/Play_ski_poles_in_snow.bnk",
+    "Media": [
+     {
+      "Id": "406564640",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "ski_poles_in_snow.wav",
+      "Path": "Media/406564640.wem",
+      "CachePath": "CD/{CD8B67E5-AA54-F264-E65A-94DE6FC25EB8}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1341097685",
+      "Name": "Play_ski_poles_in_snow",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_ski_poles_in_snow",
+      "GUID": "{869F4FF4-CD52-4CD7-909A-D1F27258FEE4}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.56801",
+      "DurationMax": "0.56801",
+      "MediaRefs": [
+       {
+        "Id": "406564640"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{7FBC18A6-FB9D-E4D5-9AED-FDB162519BB1}"
+ }
+}
