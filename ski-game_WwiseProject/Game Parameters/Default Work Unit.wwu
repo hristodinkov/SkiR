@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{B7E23B81-06B4-4CC0-ADC3-41FEDFC997B5}" SchemaVersion="133">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{B7E23B81-06B4-4CC0-ADC3-41FEDFC997B5}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{B7E23B81-06B4-4CC0-ADC3-41FEDFC997B5}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="PlayerSpeed" ID="{8902621E-E585-48C6-B036-D0D3ECB5486D}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="20"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>
