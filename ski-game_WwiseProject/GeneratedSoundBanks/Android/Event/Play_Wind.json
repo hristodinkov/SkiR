@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1020223172",
+    "Type": "Event",
+    "GUID": "{F22DF583-FB3A-4910-8AF6-D64DB54A7366}",
+    "Language": "SFX",
+    "Hash": "{EAE1AC51-8912-38B9-66D7-C877A4CEE4CB}",
+    "ObjectPath": "Play_Wind",
+    "ShortName": "Play_Wind",
+    "Path": "Event/Play_Wind.bnk",
+    "Media": [
+     {
+      "Id": "213329651",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Soundly Audio\\Wind, General, Gusts, Snow, Rustling, Howling 02 SND11624.wav",
+      "Path": "Media/213329651.wem",
+      "CachePath": "93/{93E83AE4-CB91-564F-F482-1767C2DD39E6}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1020223172",
+      "Name": "Play_Wind",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Wind",
+      "GUID": "{F22DF583-FB3A-4910-8AF6-D64DB54A7366}",
+      "DurationType": "OneShot",
+      "DurationMin": "143.124",
+      "DurationMax": "143.124",
+      "MediaRefs": [
+       {
+        "Id": "213329651"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{D742EBA7-FFF8-BACE-8F72-1CE673D145CC}"
+ }
+}

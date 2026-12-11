@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{0FEB2463-19F3-44EA-8A0C-FCBAF428079B}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{0FEB2463-19F3-44EA-8A0C-FCBAF428079B}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Wind" ID="{F22DF583-FB3A-4910-8AF6-D64DB54A7366}">
+					<ChildrenList>
+						<Action Name="" ID="{1F70288B-94A6-4F10-AD5C-A99F7F6E041B}" ShortID="798356951">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Wind_Test" ID="{B35B1C67-30E3-49E6-8C4F-B46027CBE4BC}" WorkUnitID="{EBAF0993-F61A-47FA-B1D9-2C0CD5DF4BF2}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
