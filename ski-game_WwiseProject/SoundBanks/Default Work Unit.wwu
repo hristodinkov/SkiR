@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{97880C57-AEBE-4B9B-B37A-BD88C4488A6C}" SchemaVersion="133">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{97880C57-AEBE-4B9B-B37A-BD88C4488A6C}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{2CE83B7B-C5BF-4856-B293-6DFF70A8BAFC}">
+					<ObjectInclusionList/>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

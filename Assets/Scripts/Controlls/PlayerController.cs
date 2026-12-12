@@ -102,13 +102,13 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         originRaycastVector = Vector3.up * 0.1f;
-        if(!XRSettings.isDeviceActive)
-        {
-            foreach(GameObject ski in skiPlaceholders)
-            {
-                ski.SetActive(true);
-            }
-        }
+        //if(!XRSettings.isDeviceActive)
+        //{
+        //    foreach(GameObject ski in skiPlaceholders)
+        //    {
+        //        ski.SetActive(true);
+        //    }
+        //}
     }
 
     private void OnEnable()
@@ -198,7 +198,7 @@ public class PlayerController : MonoBehaviour
         rb.AddForce(-flatVelocity * turnBrakeStrength * Mathf.Abs(turnInput), ForceMode.Acceleration);
     }
 
-    /// <summary>Applies a boost impulse. Also called by SkiSwingBoost.</summary>
+   
     public void Boost()
     {
         if (!rb || !IsGrounded()) return;
@@ -223,7 +223,7 @@ public class PlayerController : MonoBehaviour
 
     public bool IsGrounded()
     {
-        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
+        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 1f, groundLayers);
     }
 
     #endregion
