@@ -102,13 +102,13 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         originRaycastVector = Vector3.up * 0.1f;
-        if(!XRSettings.isDeviceActive)
-        {
-            foreach(GameObject ski in skiPlaceholders)
-            {
-                ski.SetActive(true);
-            }
-        }
+        //if(!XRSettings.isDeviceActive)
+        //{
+        //    foreach(GameObject ski in skiPlaceholders)
+        //    {
+        //        ski.SetActive(true);
+        //    }
+        //}
     }
 
     private void OnEnable()
@@ -223,7 +223,7 @@ public class PlayerController : MonoBehaviour
 
     public bool IsGrounded()
     {
-        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 0.1f, groundLayers);
+        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 1f, groundLayers);
     }
 
     #endregion
