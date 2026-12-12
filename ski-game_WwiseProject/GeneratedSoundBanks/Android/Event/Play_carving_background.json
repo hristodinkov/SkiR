@@ -1,0 +1,54 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3076691261",
+    "Type": "Event",
+    "GUID": "{944767D8-08B4-4AE1-80DE-2D7BF301CB5F}",
+    "Language": "SFX",
+    "Hash": "{9AD32016-66DD-31D3-8A6F-D77EEA196DBD}",
+    "ObjectPath": "Play_carving_background",
+    "ShortName": "Play_carving_background",
+    "Path": "Event/Play_carving_background.bnk",
+    "Media": [
+     {
+      "Id": "142364226",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "carving_background.wav",
+      "Path": "Media/142364226.wem",
+      "CachePath": "0F/{0F251660-EB4C-E3C5-961D-4549C04A6D30}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3076691261",
+      "Name": "Play_carving_background",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_carving_background",
+      "GUID": "{944767D8-08B4-4AE1-80DE-2D7BF301CB5F}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "142364226"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1493153371",
+      "Name": "PlayerSpeed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\PlayerSpeed",
+      "GUID": "{8902621E-E585-48C6-B036-D0D3ECB5486D}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{56FFCBCC-BFD2-C212-14FC-A499FF807094}"
+ }
+}

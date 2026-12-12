@@ -5,6 +5,7 @@
 			<ChildrenList>
 				<Sound Name="Wind_Test" ID="{B35B1C67-30E3-49E6-8C4F-B46027CBE4BC}" ShortID="292143489">
 					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
 								<Value>-14</Value>
@@ -64,6 +65,105 @@
 					</ChildrenList>
 					<ActiveSourceList>
 						<ActiveSource Name="carving_test" ID="{0EE34682-1A63-4CED-8E8C-9EA0179FCB98}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="carving_background" ID="{4462F91C-EAC3-43B5-AB27-9CF5829809EA}" ShortID="409941295">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BF64A83E-6524-4122-8196-FECFAE1EE9BB}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E5ABCD2F-260D-4695-8CAA-2068D8DD487E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="carving_background" ID="{AEA6625B-6856-43A3-B438-308111B62CEF}">
+							<PropertyList>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="9.49346"/>
+								<Property Name="TrimEnd" Type="Real64" Value="16.62888"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>carving_background.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="142364226"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{8D650857-CF0B-4E3F-AB14-510C523AFF53}" ShortID="854461119">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="Volume"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="PlayerSpeed" ID="{8902621E-E585-48C6-B036-D0D3ECB5486D}" WorkUnitID="{B7E23B81-06B4-4CC0-ADC3-41FEDFC997B5}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{BEA32602-9657-4149-81D0-6EC9519547E7}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="3"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>-35</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>20</XPos>
+														<YPos>-5</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
+					<ActiveSourceList>
+						<ActiveSource Name="carving_background" ID="{AEA6625B-6856-43A3-B438-308111B62CEF}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ski_poles_in_snow" ID="{1E813A76-B5B9-43EF-9023-31A45143E2E8}" ShortID="112639127">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BF64A83E-6524-4122-8196-FECFAE1EE9BB}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E5ABCD2F-260D-4695-8CAA-2068D8DD487E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ski_poles_in_snow" ID="{0065D9E8-50D6-40C2-8B64-A88774708095}">
+							<PropertyList>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="1.56693"/>
+								<Property Name="TrimEnd" Type="Real64" Value="2.13494"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>ski_poles_in_snow.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="406564640"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ski_poles_in_snow" ID="{0065D9E8-50D6-40C2-8B64-A88774708095}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
 			</ChildrenList>
