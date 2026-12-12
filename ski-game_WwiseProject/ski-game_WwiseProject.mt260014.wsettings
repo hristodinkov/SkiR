@@ -6,7 +6,10 @@
 				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="C:\EPS Ski Game\ski-game\ski-game_WwiseProject\Originals\SFX\"/>
 				<Property Name="AudioFilesImporter\Path" Type="string" Value="C:\Users\mt260014\Documents\Audacity\"/>
+				<Property Name="Event Action List\{47E47A39-A368-40FB-A44B-77537E4D29A0}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{79CF1A1C-887D-4CC6-A979-06AA5DE48D00}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{944767D8-08B4-4AE1-80DE-2D7BF301CB5F}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{99D6177E-F616-4DBF-B531-5576217AD1C5}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{F22DF583-FB3A-4910-8AF6-D64DB54A7366}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FB591A9D-36BE-43BE-9196-4724EBA835B4}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="EventView\FilterMode1" Type="int32" Value="2"/>
@@ -44,10 +47,16 @@
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{A45AAC64-78D1-46A7-88FA-F242B38651B4}" Type="string" Value=""/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{D5805147-985E-4C5B-B817-369AF1B7184D}" Type="string" Value="ewBCADMANQBCADEAQwA2ADcALQAzADAARQAzAC0ANAA5AEUANgAtADgAQwA0AEYALQBCADQANgAwADIANwBDAEIARQA0AEIAQwB9AAAAAQF7ADIAQwBFADgAMwBCADcAQgAtAEMANQBCAEYALQA0ADgANQA2AC0AQgAyADkAMwAtADYARABGAEYANwAwAEEAOABCAEEARgBDAH0AAAABAXsARgBCADUAOQAxAEEAOQBEAC0AMwA2AEIARQAtADQAMwBCAEUALQA5ADEAOQA2AC0ANAA3ADIANABFAEIAQQA4ADMANQBCADQAfQAAAAEBewA1AEEARQAyADUAQQAzADcALQBDAEQANAAwAC0ANABFADIAQQAtADgAOAAyAEMALQAxAEUARQA3ADgARABFADMARAA3AEEARgB9AAAAAAE="/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{FB6925F8-3EDD-42F1-B446-654A30D756CF}" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
+				<Property Name="Paste Objects\Filter Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\Last Source" Type="string" Value="{5B84554C-2F78-41F2-A800-B1748AC12D26}"/>
+				<Property Name="Paste Objects\Paste Mode" Type="int32" Value="1"/>
+				<Property Name="Paste Objects\Sync Source Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\Sync Target Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\x64_Last Targets" Type="string" Value="kwmv6xr2+kex2SwM1d9L8g=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{27092F88-225A-1154-6725-C8A34F3D4482}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="0"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="1"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{869F4FF4-CD52-4CD7-909A-D1F27258FEE4}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{CB6175F1-6080-4A23-92EF-0807E304D0C1}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>

@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3076691261	Play_carving_background			\Default Work Unit\Play_carving_background	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1493153371	PlayerSpeed			\Default Work Unit\PlayerSpeed	
+

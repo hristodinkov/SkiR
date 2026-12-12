@@ -36,6 +36,10 @@ public class SkiSwingBoost : MonoBehaviour
     private float prevLeftRelY;
     private float prevRightRelY;
     private bool wasGripping;
+    
+    public AK.Wwise.Event boostSoundEvent;
+    public float soundCooldown = 0.5f;
+    private float nextSoundTime;
 
     private void Awake()
     {
@@ -77,6 +81,12 @@ public class SkiSwingBoost : MonoBehaviour
             if (leftDownSpeed > swingSpeedThreshold && rightDownSpeed > swingSpeedThreshold)
             {
                 controller.Boost();
+                
+                if (Time.time > nextSoundTime)
+                {
+                    boostSoundEvent.Post(gameObject);
+                    nextSoundTime = Time.time + soundCooldown;
+                }
             }
         }
 
