@@ -21,12 +21,12 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Add an input action called Player/TurnRight")]
     public InputActionReference turnRightAction;
 
-    [Header("Input Actions - VR")]
-    [Space(5)]
-    [Tooltip("Add an input action called Player/TurnLeftXR")]
-    public InputActionReference turnLeftActionXR;
-    [Tooltip("Add an input action called Player/TurnRightXR")]
-    public InputActionReference turnRightActionXR;
+    //[Header("Input Actions - VR")]
+    //[Space(5)]
+    //[Tooltip("Add an input action called Player/TurnLeftXR")]
+    //public InputActionReference turnLeftActionXR;
+    //[Tooltip("Add an input action called Player/TurnRightXR")]
+    //public InputActionReference turnRightActionXR;
 
     [Header("Movement")]
     [Space(5)]
@@ -68,10 +68,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private LayerMask groundLayers;
 
-    [Header("Debug")]
-    [Space(5)]
-    public List<GameObject> skiPlaceholders;
-   
+
     #endregion
 
     #region Private Fields
@@ -102,13 +99,6 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         originRaycastVector = Vector3.up * 0.1f;
-        //if(!XRSettings.isDeviceActive)
-        //{
-        //    foreach(GameObject ski in skiPlaceholders)
-        //    {
-        //        ski.SetActive(true);
-        //    }
-        //}
     }
 
     private void OnEnable()
@@ -116,8 +106,8 @@ public class PlayerController : MonoBehaviour
         Enable(boostAction);
         Enable(turnLeftAction);
         Enable(turnRightAction);
-        Enable(turnLeftActionXR);
-        Enable(turnRightActionXR);
+        //Enable(turnLeftActionXR);
+        //Enable(turnRightActionXR);
         boostAction.action.performed += OnBoost;
     }
 
@@ -126,40 +116,25 @@ public class PlayerController : MonoBehaviour
         Disable(boostAction);
         Disable(turnLeftAction);
         Disable(turnRightAction);
-        Disable(turnLeftActionXR);
-        Disable(turnRightActionXR);
+        //Disable(turnLeftActionXR);
+        //Disable(turnRightActionXR);
         boostAction.action.performed -= OnBoost;
     }
 
     private void Update()
     {
-        SkiRotation();
+        //SkiRotation();
         speed = rb.linearVelocity.magnitude;
     }
 
     private void FixedUpdate()
     {
-        ApplyTurn();
+        //ApplyTurn();
     }
 
     #endregion
 
     #region Input Handling
-
-    private void SkiRotation()
-    {
-        float pc = 0f;
-        if (turnLeftAction.action.IsPressed()) pc -= 1f;
-        if (turnRightAction.action.IsPressed()) pc += 1f;
-
-        float vr = turnRightActionXR.action.ReadValue<float>() - turnLeftActionXR.action.ReadValue<float>();
-        if (Mathf.Abs(vr) < 0.05f)
-        {
-            vr = 0f;
-        }
-
-        turnInput = Mathf.Clamp(pc + vr, -1f, 1f);
-    }
 
     public void OnBoost(InputAction.CallbackContext context)
     {
@@ -183,6 +158,35 @@ public class PlayerController : MonoBehaviour
 
     #region Movement
 
+    public void Boost()
+    {
+        if (!rb || !IsGrounded()) return;
+        if (Time.time < lastBoostTime + boostCooldown) return;
+        if (rb.linearVelocity.magnitude > maxSpeed) return;
+
+        lastBoostTime = Time.time;
+        rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
+    }
+
+    #endregion
+
+    #region Ground Handling
+
+    public bool IsGrounded()
+    {
+        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 1f, groundLayers);
+    }
+
+    #endregion
+
+    #region Old Code 
+    private void MaxSpeedClamp()
+    {
+        if (rb.linearVelocity.magnitude > maxSpeed)
+        {
+            rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
+        }
+    }
     private void ApplyTurn()
     {
         if (turnInput == 0f) return;
@@ -198,34 +202,20 @@ public class PlayerController : MonoBehaviour
         rb.AddForce(-flatVelocity * turnBrakeStrength * Mathf.Abs(turnInput), ForceMode.Acceleration);
     }
 
-   
-    public void Boost()
-    {
-        if (!rb || !IsGrounded()) return;
-        if (Time.time < lastBoostTime + boostCooldown) return;
-        if (rb.linearVelocity.magnitude > maxSpeed) return;
+    //private void SkiRotation()
+    //{
+    //    float pc = 0f;
+    //    if (turnLeftAction.action.IsPressed()) pc -= 1f;
+    //    if (turnRightAction.action.IsPressed()) pc += 1f;
 
-        lastBoostTime = Time.time;
-        rb.AddForce(transform.forward * boostForce, ForceMode.Impulse);
-    }
+    //    float vr = turnRightActionXR.action.ReadValue<float>() - turnLeftActionXR.action.ReadValue<float>();
+    //    if (Mathf.Abs(vr) < 0.05f)
+    //    {
+    //        vr = 0f;
+    //    }
 
-    private void MaxSpeedClamp()
-    {
-        if (rb.linearVelocity.magnitude > maxSpeed)
-        {
-            rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
-        }
-    }
-
-    #endregion
-
-    #region Ground Handling
-
-    public bool IsGrounded()
-    {
-        return Physics.Raycast(RaycastOrigin, Vector3.down, groundCheckDistance + 1f, groundLayers);
-    }
-
+    //    turnInput = Mathf.Clamp(pc + vr, -1f, 1f);
+    //}
     #endregion
 }
 
