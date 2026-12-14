@@ -1,0 +1,21 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{2CE83B7B-C5BF-4856-B293-6DFF70A8BAFC}",
+    "Language": "SFX",
+    "Hash": "{71F9CEB8-45DE-23D7-AC26-882EA609EB7A}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk"
+   }
+  ],
+  "FileHash": "{3A8331A0-E32F-290B-0DF1-F32E893C3BF1}"
+ }
+}

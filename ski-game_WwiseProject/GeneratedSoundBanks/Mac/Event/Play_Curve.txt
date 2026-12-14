@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3485936003	Play_Curve			\Default Work Unit\Play_Curve	
+
