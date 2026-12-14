@@ -3221,6 +3221,11 @@ MonoBehaviour:
   startThreshold: 0.3
   stopThreshold: 0.15
   minSpeed: 2
+--- !u!1 &306884691 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4461452172140732287, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 306884687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &306884692 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4983877266776964580, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
@@ -3232,6 +3237,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 641b04cac39fec74e8579ad18d0c8f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArmSteering
+--- !u!1 &306884693 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 79305215233155495, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 306884687}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &306884694 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2707270451685102975, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 306884687}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &306884695 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6699881409911505376, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 306884687}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &306884696 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2370823901895951806, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 306884687}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &308292804
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10785,6 +10810,9 @@ GameObject:
   - component: {fileID: 986605102}
   - component: {fileID: 986605101}
   - component: {fileID: 986605100}
+  - component: {fileID: 986605105}
+  - component: {fileID: 986605104}
+  - component: {fileID: 986605103}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -10818,14 +10846,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MenuToggle
   menuAction: {fileID: 201840684118252713, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   worldCanvas: {fileID: 728447826}
-  head: {fileID: 0}
+  head: {fileID: 306884694}
   distance: 1.5
   pauseGame: 1
   menuInteractors:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 306884691}
+  - {fileID: 306884695}
+  - {fileID: 306884693}
+  - {fileID: 306884696}
 --- !u!4 &986605102
 Transform:
   m_ObjectHideFlags: 0
@@ -10841,6 +10869,48 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &986605103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986605099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a360248adbdb8604bb7055d0c069e0ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSetting
+  slider: {fileID: 1761372145}
+  parameterName: DistractionVolume
+--- !u!114 &986605104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986605099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a360248adbdb8604bb7055d0c069e0ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSetting
+  slider: {fileID: 1761372146}
+  parameterName: AmbientVolume
+--- !u!114 &986605105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986605099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a360248adbdb8604bb7055d0c069e0ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSetting
+  slider: {fileID: 1761372147}
+  parameterName: MasterVolume
 --- !u!1 &989239144
 GameObject:
   m_ObjectHideFlags: 0
@@ -19523,6 +19593,39 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
+--- !u!114 &1761372145 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 75362079950386748, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
+  m_PrefabInstance: {fileID: 1761372144}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1761372146 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7815465111976415852, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
+  m_PrefabInstance: {fileID: 1761372144}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1761372147 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 761567817034280641, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
+  m_PrefabInstance: {fileID: 1761372144}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1770883125
 PrefabInstance:
   m_ObjectHideFlags: 0
