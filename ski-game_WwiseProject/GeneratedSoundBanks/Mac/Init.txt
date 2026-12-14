@@ -1,5 +1,12 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2306406589	DistractionVolume			\Default Work Unit\DistractionVolume	
+	2918011349	MasterVolume			\Default Work Unit\MasterVolume	
+	3546521921	AmbientVolume			\Default Work Unit\AmbientVolume	
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
+	77978275	Ambient			\Default Work Unit\Main Audio Bus\Ambient	
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+	2815567806	Distractions			\Default Work Unit\Main Audio Bus\Distractions	
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

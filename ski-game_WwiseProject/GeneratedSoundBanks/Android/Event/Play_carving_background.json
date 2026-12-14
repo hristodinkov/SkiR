@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{944767D8-08B4-4AE1-80DE-2D7BF301CB5F}",
     "Language": "SFX",
-    "Hash": "{AEBC6088-56DF-780C-4CC7-7E87F17C534E}",
+    "Hash": "{39F5E306-F034-AAA4-C592-B301E27BF1C0}",
     "ObjectPath": "Play_carving_background",
     "ShortName": "Play_carving_background",
     "Path": "Event/Play_carving_background.bnk",
@@ -49,6 +49,6 @@
     ]
    }
   ],
-  "FileHash": "{F8502583-61F6-408E-B580-A71D927B623B}"
+  "FileHash": "{15EFA8B9-314F-42C0-2013-66D8468C615C}"
  }
 }

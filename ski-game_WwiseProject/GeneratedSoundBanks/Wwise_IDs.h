@@ -21,6 +21,9 @@ namespace AK
 
     namespace GAME_PARAMETERS
     {
+        static const AkUniqueID AMBIENTVOLUME = 3546521921U;
+        static const AkUniqueID DISTRACTIONVOLUME = 2306406589U;
+        static const AkUniqueID MASTERVOLUME = 2918011349U;
         static const AkUniqueID PLAYERSPEED = 1493153371U;
     } // namespace GAME_PARAMETERS
 
@@ -32,6 +35,8 @@ namespace AK
 
     namespace BUSSES
     {
+        static const AkUniqueID AMBIENT = 77978275U;
+        static const AkUniqueID DISTRACTIONS = 2815567806U;
         static const AkUniqueID MAIN_AUDIO_BUS = 2246998526U;
     } // namespace BUSSES
 
