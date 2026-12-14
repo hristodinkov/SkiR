@@ -362,6 +362,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2799923907253042764, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5513089606147098201, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: boostSoundEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 3ab03e68f2ac0d64294657438ea8764c, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
