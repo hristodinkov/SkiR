@@ -246,16 +246,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!4 &173586399 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4486800480305960360, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-  m_PrefabInstance: {fileID: 2027556093}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &839559222 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4265087677086942569, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-  m_PrefabInstance: {fileID: 2027556093}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1223951369
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -453,11 +443,97 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
---- !u!1 &1311282277 stripped
+--- !u!1 &1238334957
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 2755141388507914152, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-  m_PrefabInstance: {fileID: 2027556093}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1238334960}
+  - component: {fileID: 1238334959}
+  - component: {fileID: 1238334958}
+  m_Layer: 0
+  m_Name: Amb_Wind
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1238334958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238334957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2b488e0e462a5c49811b4c65deb3cf4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAmbient
+  triggerList: f7e1664c
+  useOtherObject: 0
+  actionOnEventType: 0
+  curveInterpolation: 4
+  enableActionOnEvent: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: c39d394e2f5997c429f96136a9ab248c, type: 2}
+  useCallbacks: 0
+  stopSoundOnDestroy: 1
+  Callbacks: []
+  soundEmitterObject: {fileID: 0}
+  transitionDuration: 0
+  eventIdInternal: 0
+  valueGuidInternal: 
+  m_callbackDataInternal: {fileID: 0}
+  MultiPositionType: 1
+  multiPositionTypeLabel: 0
+  attenuationSphereColor: {r: 1, g: 0, b: 0, a: 0.1}
+  LargeModePositions: []
+  multiPositionArray: []
+--- !u!114 &1238334959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238334957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40ec38bd71e20804894185987c4b4a48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  usePositionOffsetData: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
+--- !u!4 &1238334960
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238334957}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2578.091, y: 0.00004, z: -585.32935}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1348006389 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7165568810906863152, guid: d39925fcd46e1fc4e9aa8fb05aa2b887, type: 3}
@@ -520,11 +596,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1555231098 stripped
+--- !u!1 &1781665006
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 5128680539480293687, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
-  m_PrefabInstance: {fileID: 2027556093}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1781665008}
+  - component: {fileID: 1781665007}
+  m_Layer: 0
+  m_Name: AkBank
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1781665007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1781665006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1970141e4d5d55f449731a72ec689d51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkBank
+  triggerList: ae8d9d44
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 3fe35e6a8773112418bce44c8f90c123, type: 2}
+  decodeBank: 0
+  overrideLoadSetting: 0
+  loadAsynchronous: 0
+  saveDecodedBank: 0
+  unloadTriggerList: 958ca0ea
+  bankNameInternal: 
+  valueGuidInternal: 
+--- !u!4 &1781665008
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1781665006}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2578.091, y: 0.00004, z: -585.32935}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2005471969
 GameObject:
   m_ObjectHideFlags: 0
@@ -569,14 +697,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MenuToggle
   menuAction: {fileID: 201840684118252713, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   worldCanvas: {fileID: 1348006389}
-  head: {fileID: 173586399}
+  head: {fileID: 0}
   distance: 1.5
   pauseGame: 1
   menuInteractors:
-  - {fileID: 1311282277}
-  - {fileID: 1555231098}
-  - {fileID: 2061835836}
-  - {fileID: 839559222}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!4 &2005471972
 Transform:
   m_ObjectHideFlags: 0
@@ -604,6 +732,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 5513089606147098201, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      propertyPath: boostSoundEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 3ab03e68f2ac0d64294657438ea8764c, type: 2}
     - target: {fileID: 7500379698693733090, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -971.90393
@@ -649,16 +781,16 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4486800480305960363, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2027556096}
-    - targetCorrespondingSourceObject: {fileID: 4486800480305960363, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2027556095}
   m_SourcePrefab: {fileID: 100100000, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
 --- !u!1 &2027556094 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 4486800480305960363, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
   m_PrefabInstance: {fileID: 2027556093}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &2027556095
@@ -670,13 +802,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 2027556094}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 89ec33210d705bd40b0244dc396b4952, type: 3}
+  m_Script: {fileID: 11500000, guid: 41d3cbbf3a1c7bf4e8bc7d547d2a9f1b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAudioListener
-  isDefaultListener: 1
-  bOverrideScalingFactor: 0
-  scalingFactor: -1
-  listenerId: 0
+  m_EditorClassIdentifier: Assembly-CSharp::CarvingSound
+  steering: {fileID: 2027556098}
+  carvingSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4f58386351d81764bac81dcd77148532, type: 2}
+  startThreshold: 0.3
+  stopThreshold: 0.15
+  minSpeed: 2
 --- !u!114 &2027556096
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -686,26 +822,29 @@ MonoBehaviour:
   m_GameObject: {fileID: 2027556094}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 40ec38bd71e20804894185987c4b4a48, type: 3}
+  m_Script: {fileID: 11500000, guid: 451ccab49c7edac42adbcb8858c8448d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
-  m_listeners:
-    initialListenerList: []
-    useDefaultListeners: 1
-  isEnvironmentAware: 0
-  isStaticObject: 0
-  usePositionOffsetData: 0
-  m_positionOffsetData:
-    KeepMe: 0
-    positionOffset: {x: 0, y: 0, z: 0}
-  scalingFactor: 1
-  m_posOffsetData: {fileID: 0}
-  listenerMask: 1
---- !u!1 &2061835836 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1931981354436960624, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::MoveSound
+  MoveSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: ad9140e4d78d1564f8d655a160eb49e1, type: 2}
+  speedParameter:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: cb318ac65c0962549a7731b6dfd9b075, type: 2}
+  minSpeed: 0.5
+--- !u!114 &2027556098 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4983877266776964580, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
   m_PrefabInstance: {fileID: 2027556093}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2027556094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641b04cac39fec74e8579ad18d0c8f82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmSteering
 --- !u!1001 &1208561101341268300
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -773,3 +912,5 @@ SceneRoots:
   - {fileID: 2005471972}
   - {fileID: 1223951369}
   - {fileID: 1504625084}
+  - {fileID: 1781665008}
+  - {fileID: 1238334960}
