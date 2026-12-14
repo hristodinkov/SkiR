@@ -1,25 +1,33 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class CarvingSound : MonoBehaviour
 {
-    public AK.Wwise.Event CarvingSoundEvent;
-    public InputActionReference buttonXR;
-    public InputActionReference button2XR;
-    public InputActionReference button;
-    public InputActionReference button2;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public ArmSteering steering;
+    public AK.Wwise.Event carvingSoundEvent;
 
-    // Update is called once per frame
+    public float startThreshold = 0.3f;  
+    public float stopThreshold = 0.15f;  
+    public float minSpeed = 2f;          
+
+    Rigidbody rb;
+    bool isPlaying;
+
+    void Awake() => rb = steering.GetComponent<Rigidbody>();
+
     void Update()
     {
-        if (button.action.WasPressedThisFrame() || button2.action.WasPressedThisFrame() || buttonXR.action.WasPressedThisFrame() || button2XR.action.WasPressedThisFrame())
-            CarvingSoundEvent.Post(gameObject);
-        if (button.action.WasReleasedThisFrame() || button2.action.WasReleasedThisFrame() || buttonXR.action.WasReleasedThisFrame() || button2XR.action.WasReleasedThisFrame())
-            CarvingSoundEvent.Stop(gameObject);
+        float amount = Mathf.Abs(steering.Steer);
+        bool fastEnough = rb.linearVelocity.magnitude > minSpeed;
+
+        if (!isPlaying && amount > startThreshold && fastEnough)
+        {
+            carvingSoundEvent.Post(gameObject);
+            isPlaying = true;
+        }
+        else if (isPlaying && (amount < stopThreshold || !fastEnough))
+        {
+            carvingSoundEvent.Stop(gameObject, 200);
+            isPlaying = false;
+        }
     }
 }

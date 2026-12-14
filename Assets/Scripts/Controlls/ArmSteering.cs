@@ -12,6 +12,7 @@ public class ArmSteering : MonoBehaviour
 
     Rigidbody rb;
     float steer; // -1 (left) to 1 (right)
+    public float Steer => steer;
 
     [SerializeField] float minSpeed = 2f;   
     [SerializeField] float fullSpeed = 10f;

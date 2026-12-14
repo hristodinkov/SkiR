@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{F22DF583-FB3A-4910-8AF6-D64DB54A7366}",
     "Language": "SFX",
-    "Hash": "{44B42DDB-39F8-F909-3224-0E52A3EA5C59}",
+    "Hash": "{8790AD11-673A-BB63-33B6-85A8E1D61EF8}",
     "ObjectPath": "Play_Wind",
     "ShortName": "Play_Wind",
     "Path": "Event/Play_Wind.bnk",
@@ -41,6 +41,6 @@
     ]
    }
   ],
-  "FileHash": "{52D79D76-FFFD-915A-99CC-FA560BB2AFDA}"
+  "FileHash": "{8154610D-7EAB-97BF-333B-11869035BE41}"
  }
 }
