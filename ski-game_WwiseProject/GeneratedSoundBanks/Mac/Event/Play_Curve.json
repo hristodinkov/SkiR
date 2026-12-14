@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{99D6177E-F616-4DBF-B531-5576217AD1C5}",
     "Language": "SFX",
-    "Hash": "{B2FD1C32-4411-0B91-9C56-1E71BF9D6383}",
+    "Hash": "{418A374E-DDAF-4BB3-115B-6813CD818F67}",
     "ObjectPath": "Play_Curve",
     "ShortName": "Play_Curve",
     "Path": "Event/Play_Curve.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{4D077A85-7EB1-946A-1C9A-E30ACDF5EC5C}"
+  "FileHash": "{A1A3F2B5-D937-234E-7F5D-5225803E75FB}"
  }
 }

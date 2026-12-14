@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{869F4FF4-CD52-4CD7-909A-D1F27258FEE4}",
     "Language": "SFX",
-    "Hash": "{E102117F-0993-269F-FC7F-4EA272D6B03F}",
+    "Hash": "{D67B2107-3EC6-2C70-E5C7-D081379CDA35}",
     "ObjectPath": "Play_ski_poles_in_snow",
     "ShortName": "Play_ski_poles_in_snow",
     "Path": "Event/Play_ski_poles_in_snow.bnk",
@@ -43,6 +43,6 @@
     ]
    }
   ],
-  "FileHash": "{8DFC215F-41F6-A005-F0D4-970B4041A97C}"
+  "FileHash": "{AA96077F-E9ED-13DE-A3A7-B19C729EA9E4}"
  }
 }
