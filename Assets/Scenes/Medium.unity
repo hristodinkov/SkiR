@@ -310,6 +310,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f4ac76ce55ae483439e3d0d8fb3b170d, type: 3}
+--- !u!1 &455024479 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &455024481 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4983877266776964580, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455024479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641b04cac39fec74e8579ad18d0c8f82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmSteering
+--- !u!114 &455024489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455024479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d3cbbf3a1c7bf4e8bc7d547d2a9f1b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarvingSound
+  steering: {fileID: 455024481}
+  carvingSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4f58386351d81764bac81dcd77148532, type: 2}
+  startThreshold: 0.3
+  stopThreshold: 0.15
+  minSpeed: 2
+--- !u!114 &455024490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455024479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 451ccab49c7edac42adbcb8858c8448d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveSound
+  MoveSoundEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: ad9140e4d78d1564f8d655a160eb49e1, type: 2}
+  speedParameter:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: cb318ac65c0962549a7731b6dfd9b075, type: 2}
+  minSpeed: 0.5
 --- !u!1001 &481275091
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -373,8 +430,24 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 455024490}
+    - targetCorrespondingSourceObject: {fileID: 2579120405937564952, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 455024489}
   m_SourcePrefab: {fileID: 100100000, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+--- !u!1 &569154838 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 79305215233155495, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &581945811 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6699881409911505376, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &630008416
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -684,6 +757,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f4ac76ce55ae483439e3d0d8fb3b170d, type: 3}
+--- !u!1 &923569259 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4461452172140732287, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &933591710 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 460422, guid: f4ac76ce55ae483439e3d0d8fb3b170d, type: 3}
@@ -954,6 +1032,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a26144b7038a3714f8e821ac03667e27, type: 3}
+--- !u!4 &1298111391 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2707270451685102975, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1368814781
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1145,6 +1228,11 @@ MonoBehaviour:
 Transform:
   m_CorrespondingSourceObject: {fileID: 460422, guid: f4ac76ce55ae483439e3d0d8fb3b170d, type: 3}
   m_PrefabInstance: {fileID: 1672778211}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1531652863 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2370823901895951806, guid: 5239d82d7ef22f14a8e79fa581a5304f, type: 3}
+  m_PrefabInstance: {fileID: 481275091}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1553585601
 PrefabInstance:
@@ -1678,14 +1766,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MenuToggle
   menuAction: {fileID: 201840684118252713, guid: fc2f8001513017945a8a4d8097f79b5d, type: 3}
   worldCanvas: {fileID: 2102062571}
-  head: {fileID: 0}
+  head: {fileID: 1298111391}
   distance: 1.5
   pauseGame: 1
   menuInteractors:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 923569259}
+  - {fileID: 581945811}
+  - {fileID: 569154838}
+  - {fileID: 1531652863}
 --- !u!4 &1781357435
 Transform:
   m_ObjectHideFlags: 0
